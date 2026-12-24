@@ -11,16 +11,18 @@
 <meta property="og:description" content="Shopify apps for growing stores: MorePerCart and Variant Lister.">
 <meta property="og:url" content="https://coltonlabs.com/">
 <meta property="og:type" content="website">
-<link rel="stylesheet" href="styles.css">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
 <header>
   <div class="wrap bar">
-    <a class="logo" href="#top"><img src="favicon.svg" alt="">Colton Labs</a>
+    <a class="logo" href="#top"><img src="favicon.svg" alt="">Colton<span>Labs</span></a>
     <nav aria-label="Main">
       <a href="#apps">Apps</a>
       <a href="#about">About</a>
-      <a href="#contact">Contact</a>
+      <a class="btn sm" href="#contact">Contact</a>
     </nav>
   </div>
 </header>
@@ -28,9 +30,52 @@
 <main id="top">
   <div class="hero">
     <div class="wrap">
-      <h1>Shopify apps that help growing stores sell more.</h1>
+      <div class="copy">
+      <span class="pill"><i></i>Shopify app studio · Arizona</span>
+      <h1>Shopify apps that help<br>growing stores <em>sell more.</em></h1>
       <p>Colton Labs is a small software studio in Arizona. We build simple, focused apps for Shopify merchants.</p>
       <a class="btn" href="#apps">See our apps</a>
+    </div>
+    <div class="demo" aria-label="Interactive example storefront">
+      <div class="bar"><strong>Store preview</strong><button id="reset">Reset ↻</button></div>
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+          <linearGradient id="shade" x2="1" y2=".6"><stop stop-color="white" stop-opacity=".28"/><stop offset=".35" stop-opacity=".04"/><stop offset=".7" stop-color="white" stop-opacity=".09"/><stop offset="1" stop-opacity=".2"/></linearGradient>
+          <path id="shape" d="M45 12Q60 17 75 12L98 21Q103 23 105 29L117 54 96 64 89 52 91 111Q61 116 29 111L31 52 24 64 3 54 16 27Q18 23 22 21Z"/>
+          <symbol id="tee" viewBox="0 0 120 124">
+            <use href="#shape" fill="currentColor"/><use href="#shape" fill="url(#shade)"/>
+            <path d="M45 12Q60 17 75 12Q60 37 45 12" opacity=".38"/>
+            <path d="M42 13Q60 44 78 13M20 23Q32 33 31 52M100 23Q88 33 89 52M29 106Q60 111 91 106M6 49L26 59M114 49L94 59" fill="none" stroke="black" opacity=".15"/>
+            <path d="M30 54L40 87 30 72M89 54L76 99 90 72M37 26L25 47 30 31" opacity=".06"/>
+          </symbol>
+        </defs>
+      </svg>
+      <div class="products"><button class="product" aria-label="Add Ocean tee to demo cart" style="color:#3374ca;--tint:#edf5ff">
+        <svg viewBox="0 0 120 124" aria-hidden="true"><use href="#tee"/></svg>
+        <span>Ocean <b>+</b></span></button><button class="product" aria-label="Add Sage tee to demo cart" style="color:#7b9881;--tint:#eff5ef">
+        <svg viewBox="0 0 120 124" aria-hidden="true"><use href="#tee"/></svg>
+        <span>Sage <b>+</b></span></button><button class="product" aria-label="Add Clay tee to demo cart" style="color:#cb7553;--tint:#fcf1eb">
+        <svg viewBox="0 0 120 124" aria-hidden="true"><use href="#tee"/></svg>
+        <span>Clay <b>+</b></span></button></div>
+      <small>Classic tee · $25 each · Tap a color to add</small>
+      <div class="bar total"><strong>Cart <span id="count">(0)</span></strong><strong id="sum">$0</strong></div>
+      <progress max="75" value="0" aria-label="Free shipping progress"></progress>
+      <div id="reward" aria-live="polite">$75 away from free shipping</div>
+    </div>
+    <script>
+      const byId = id => document.getElementById(id);
+      let items = 0;
+      function update(n) {
+        items = n;
+        const total = n * 25;
+        byId('count').textContent = '(' + n + ')';
+        byId('sum').textContent = '$' + total;
+        document.querySelector('progress').value = total;
+        byId('reward').textContent = total >= 75 ? 'Free shipping unlocked! · $' + total + ' in cart' : '$' + (75 - total) + ' away from free shipping';
+      }
+      document.querySelectorAll('.product').forEach(button => button.onclick = () => update(items + 1));
+      byId('reset').onclick = () => update(0);
+    </script>
     </div>
   </div>
 
@@ -41,8 +86,8 @@
       <div class="apps">
         <article class="card">
           <span class="tag">Coming soon to the Shopify App Store</span>
-          <h3>MorePerCart</h3>
-          <p>Upsells, rewards, bundles and a cart drawer for Shopify. Give shoppers better recommendations, rewards and offers from the product page through after payment, and see what works from one dashboard.</p>
+          <svg viewBox="0 0 120 44" aria-hidden="true"><rect x="2" y="18" width="116" height="8" rx="4" fill="#e8e8ed"/><rect x="2" y="18" width="84" height="8" rx="4" fill="#0071e3"/><circle cx="104" cy="22" r="13" fill="#fff" stroke="#0071e3" stroke-width="2.5"/><path d="M98 22l4 4 8-8" fill="none" stroke="#0071e3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>MorePerCart</h3>
+          <p>Upsells, rewards, bundles and a cart drawer for Shopify. Give shoppers better recommendations, rewards and offers from the product page to post-purchase, and see what works from one dashboard.</p>
           <ul>
             <li>Free-shipping and gift-tier rewards bar</li>
             <li>Bundles, quantity breaks and free gifts</li>
@@ -54,7 +99,7 @@
         </article>
         <article class="card">
           <span class="tag">In development</span>
-          <h3>Variant Lister</h3>
+          <svg viewBox="0 0 120 44" aria-hidden="true"><rect x="4" y="8" width="30" height="30" rx="8" fill="#f0f7ff"/><rect x="45" y="8" width="30" height="30" rx="8" fill="#f0f7ff"/><rect x="86" y="8" width="30" height="30" rx="8" fill="#0071e3"/><path d="M101 16v14M94 23h14" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M12 30l7-14 7 14z" fill="#6fb4f2"/><circle cx="60" cy="23" r="7" fill="#6fb4f2"/></svg><h3>Variant Lister</h3>
           <p>Show each color or size as its own product card on your collection, search and home pages, without duplicating products in your store.</p>
           <ul>
             <li>Choose which options become their own cards, such as Color</li>
