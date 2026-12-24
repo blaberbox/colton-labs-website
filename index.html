@@ -12,127 +12,108 @@
 <meta property="og:url" content="https://coltonlabs.com/">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=3">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="studio.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://coltonlabs.com/#organization", "name": "Colton Labs", "legalName": "Colton Labs LLC", "url": "https://coltonlabs.com/"}, {"@type": "WebSite", "name": "Colton Labs", "url": "https://coltonlabs.com/", "publisher": {"@type": "Organization", "@id": "https://coltonlabs.com/#organization", "name": "Colton Labs", "legalName": "Colton Labs LLC", "url": "https://coltonlabs.com/"}}]}</script>
 </head>
-<body>
-<header>
-  <div class="wrap bar">
-    <a class="logo" href="#top"><img src="favicon.svg" alt="">Colton<span>Labs</span></a>
-    <nav aria-label="Main">
-      <a href="#apps">Apps</a>
-      <a href="#about">About</a>
-      <a class="btn sm" href="#contact">Contact</a>
-    </nav>
-  </div>
-</header>
-
-<main id="top">
-  <div class="hero">
-    <div class="wrap">
-      <div class="copy">
-      <span class="pill"><i></i>Shopify app studio · Arizona</span>
-      <h1>Shopify apps that help<br>growing stores <em>sell more.</em></h1>
-      <p>Colton Labs is a small software studio in Arizona. We build simple, focused apps for Shopify merchants.</p>
-      <a class="btn" href="#apps">See our apps</a>
-    </div>
-    <div class="demo" aria-label="Interactive example storefront">
-      <div class="bar"><strong>Store preview</strong><button id="reset">Reset ↻</button></div>
-      <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-        <defs>
-          <linearGradient id="shade" x2="1" y2=".6"><stop stop-color="white" stop-opacity=".28"/><stop offset=".35" stop-opacity=".04"/><stop offset=".7" stop-color="white" stop-opacity=".09"/><stop offset="1" stop-opacity=".2"/></linearGradient>
-          <path id="shape" d="M45 12Q60 17 75 12L98 21Q103 23 105 29L117 54 96 64 89 52 91 111Q61 116 29 111L31 52 24 64 3 54 16 27Q18 23 22 21Z"/>
-          <symbol id="tee" viewBox="0 0 120 124">
-            <use href="#shape" fill="currentColor"/><use href="#shape" fill="url(#shade)"/>
-            <path d="M45 12Q60 17 75 12Q60 37 45 12" opacity=".38"/>
-            <path d="M42 13Q60 44 78 13M20 23Q32 33 31 52M100 23Q88 33 89 52M29 106Q60 111 91 106M6 49L26 59M114 49L94 59" fill="none" stroke="black" opacity=".15"/>
-            <path d="M30 54L40 87 30 72M89 54L76 99 90 72M37 26L25 47 30 31" opacity=".06"/>
-          </symbol>
-        </defs>
-      </svg>
-      <div class="products"><button class="product" aria-label="Add Ocean tee to demo cart" style="color:#3374ca;--tint:#edf5ff">
-        <svg viewBox="0 0 120 124" aria-hidden="true"><use href="#tee"/></svg>
-        <span>Ocean <b>+</b></span></button><button class="product" aria-label="Add Sage tee to demo cart" style="color:#7b9881;--tint:#eff5ef">
-        <svg viewBox="0 0 120 124" aria-hidden="true"><use href="#tee"/></svg>
-        <span>Sage <b>+</b></span></button><button class="product" aria-label="Add Clay tee to demo cart" style="color:#cb7553;--tint:#fcf1eb">
-        <svg viewBox="0 0 120 124" aria-hidden="true"><use href="#tee"/></svg>
-        <span>Clay <b>+</b></span></button></div>
-      <small>Classic tee · $25 each · Tap a color to add</small>
-      <div class="bar total"><strong>Cart <span id="count">(0)</span></strong><strong id="sum">$0</strong></div>
-      <progress max="75" value="0" aria-label="Free shipping progress"></progress>
-      <div id="reward" aria-live="polite">$75 away from free shipping</div>
-    </div>
-    <script>
-      const byId = id => document.getElementById(id);
-      let items = 0;
-      function update(n) {
-        items = n;
-        const total = n * 25;
-        byId('count').textContent = '(' + n + ')';
-        byId('sum').textContent = '$' + total;
-        document.querySelector('progress').value = total;
-        byId('reward').textContent = total >= 75 ? 'Free shipping unlocked! · $' + total + ' in cart' : '$' + (75 - total) + ' away from free shipping';
-      }
-      document.querySelectorAll('.product').forEach(button => button.onclick = () => update(items + 1));
-      byId('reset').onclick = () => update(0);
-    </script>
-    </div>
-  </div>
-
-  <section id="apps">
-    <div class="wrap">
-      <h2>Our apps</h2>
-      <p class="lead">Two Shopify apps, each built to do one job well.</p>
-      <div class="apps">
-        <article class="card">
-          <span class="tag">Coming soon to the Shopify App Store</span>
-          <svg viewBox="0 0 120 44" aria-hidden="true"><rect x="2" y="18" width="116" height="8" rx="4" fill="#e8e8ed"/><rect x="2" y="18" width="84" height="8" rx="4" fill="#0071e3"/><circle cx="104" cy="22" r="13" fill="#fff" stroke="#0071e3" stroke-width="2.5"/><path d="M98 22l4 4 8-8" fill="none" stroke="#0071e3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>MorePerCart</h3>
-          <p>Upsells, rewards, bundles and a cart drawer for Shopify. Give shoppers better recommendations, rewards and offers from the product page to post-purchase, and see what works from one dashboard.</p>
-          <ul>
-            <li>Free-shipping and gift-tier rewards bar</li>
-            <li>Bundles, quantity breaks and free gifts</li>
-            <li>No code and no theme edits</li>
-          </ul>
-          <div class="actions">
-            <a class="btn" href="https://morepercart.com">Explore MorePerCart</a>
-          </div>
-        </article>
-        <article class="card">
-          <span class="tag">In development</span>
-          <svg viewBox="0 0 120 44" aria-hidden="true"><rect x="4" y="8" width="30" height="30" rx="8" fill="#f0f7ff"/><rect x="45" y="8" width="30" height="30" rx="8" fill="#f0f7ff"/><rect x="86" y="8" width="30" height="30" rx="8" fill="#0071e3"/><path d="M101 16v14M94 23h14" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M12 30l7-14 7 14z" fill="#6fb4f2"/><circle cx="60" cy="23" r="7" fill="#6fb4f2"/></svg><h3>Variant Lister</h3>
-          <p>Show each color as a separate card in Shopify collections and search results. Shoppers can spot the shade they want while you manage one product.</p>
-          <ul>
-            <li>Group by color or show every variant</li>
-            <li>Match cards to Shopify Search &amp; Discovery filters</li>
-            <li>Choose how to display sold-out options</li>
-          </ul>
-          <a class="btn" href="variant-lister.html">Explore Variant Lister</a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section id="about" class="about">
-    <div class="wrap">
-      <h2>About Colton Labs</h2>
-      <p>Colton Labs LLC is an Arizona company that makes software for Shopify merchants. We build apps that are light on your store, easy to set up and priced plainly.</p>
-    </div>
-  </section>
-
-  <section id="contact">
-    <div class="wrap">
-      <h2>Contact</h2>
-      <p class="lead">For help with MorePerCart, email <a href="mailto:help@morepercart.com">help@morepercart.com</a>.</p>
-    </div>
-  </section>
+<body id="top">
+<header><div class="wrap row">
+<a class="brand" href="#top">Colton <i>Labs</i></a>
+<nav><a href="#apps">Our apps</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<div class="wrap split hero">
+<div>
+<span class="label">Shopify app studio &nbsp; / &nbsp; Arizona</span>
+<h1>From collection<br>to <i>checkout.</i></h1>
+<p>We build Shopify apps that help shoppers find the right color, discover a matching piece and see what’s left to earn a reward.</p>
+<a class="btn" href="#apps">Explore our apps <span>↓</span></a>
+</div>
+<div class="demo">
+<div class="row"><span class="label">Store preview</span><button id="reset">Reset ↻</button></div>
+<h2>The accessories edit</h2>
+<div class="grid">
+<button data-price="285" aria-label="Add leather bag for $285"><span class="photo"></span>Leather bag<small>$285</small></button>
+<button data-price="145" aria-label="Add sunglasses for $145"><span class="photo right"></span>Sunglasses<small>$145</small></button>
+<button data-price="340" aria-label="Add gold watch for $340"><span class="photo bottom"></span>Gold watch<small>$340</small></button>
+</div>
+<div class="row total"><span>Cart (<span id="count">0</span>)</span><strong id="sum">$0</strong></div>
+<progress max="400" value="0" aria-label="Free shipping progress"></progress>
+<div id="reward" role="status">$400 away from free shipping</div>
+<small>Tap a product to add it. Demo only.</small>
+</div>
+</div>
+<div id="apps">
+<section class="wrap split">
+<div class="photo right bottom editorial" role="img" aria-label="Leather bag, sunglasses and gold watch on travertine plinths"></div>
+<div>
+<span class="label">01 &nbsp; / &nbsp; MorePerCart · Coming soon</span>
+<h2>A cart that <i>pairs well.</i></h2>
+<p>A shopper adds the $285 bag. The cart shows they’re $115 from free shipping. A $145 pair of sunglasses completes the look and takes the order past the threshold.</p>
+<ul><li>Suggest complementary products in the cart.</li><li>Show progress toward shipping rewards and free gifts.</li><li>Compare views, adds and attributed sales by offer.</li></ul>
+<a class="line" href="https://morepercart.com/">Explore MorePerCart →</a>
+</div>
+</section>
+<section class="wrap split variants">
+<div>
+<span class="label">02 &nbsp; / &nbsp; Variant Lister · In development</span>
+<h2>One design.<br><i>Every shade.</i></h2>
+<p>Someone shopping for an ivory bag might scroll right past a brown one. Variant Lister is designed to give each color its own place in your Shopify collection while you manage a single product.</p>
+<p>Choose which options get a card, match them to shopper filters and decide how sold-out shades appear.</p>
+<a class="line" href="variant-lister.html">Explore Variant Lister →</a>
+</div>
+<div class="swatches">
+<div id="bag" class="photo leather" role="img" aria-label="Ivory leather bag"></div>
+<div class="row"><span id="shade" aria-live="polite">Ivory</span>
+<div class="dots" aria-label="Choose a bag color" role="group">
+<button aria-label="Ivory" aria-pressed="true" style="--tone:#eadac1"></button>
+<button aria-label="Burgundy" aria-pressed="false" style="--tone:#641e25"></button>
+<button aria-label="Forest" aria-pressed="false" style="--tone:#334435"></button>
+<button aria-label="Espresso" aria-pressed="false" style="--tone:#442818"></button>
+</div></div></div>
+</section>
+</div>
+<section id="about" class="split">
+<div class="photo leather right bottom" role="img" aria-label="Gold clasp and grain of a cognac leather handbag"></div>
+<div><span class="label">About Colton Labs</span>
+<h2>Small details.<br><i>Better shopping.</i></h2>
+<p>Colton Labs is an independent software studio in Arizona. We design for the moments when a shopper has a question. Does it come in another shade? What goes with it? How close am I to free shipping?</p>
+<p>Our apps bring those answers into the collection and the cart, where shoppers make their choices.</p>
+</div>
+</section>
+<section class="wrap split faq">
+<h2>For <i>merchants.</i></h2>
+<div>
+<details open><summary>Which app should I start with?</summary><p>Choose MorePerCart for product pairings, bundles and rewards. If customers miss colors or finishes on collection pages, explore Variant Lister.</p></details>
+<details><summary>When can I install the apps?</summary><p>MorePerCart is coming soon. <a href="https://morepercart.com/#waitlist">Join the waitlist</a> for launch updates. Variant Lister is still in development.</p></details>
+<details><summary>What will the apps cost?</summary><p>Both apps will offer a free plan and a 14-day free trial on paid plans. MorePerCart paid plans start at $9 per month and Variant Lister at $9.99 per month, in USD.</p></details>
+</div>
+</section>
 </main>
-
-<footer>
-  <div class="wrap bar">
-    <span>&copy; 2026 Colton Labs LLC</span>
-    <span>Arizona, USA</span>
-  </div>
-</footer>
-</body>
-</html>
+<footer id="contact"><div class="wrap">
+<span class="label">MorePerCart support</span>
+<div class="row"><a class="mail" href="mailto:help@morepercart.com">help@morepercart.com →</a><a href="#top">Back to top ↑</a></div>
+<small>© 2026 Colton Labs LLC &nbsp; · &nbsp; Arizona, USA</small>
+</div></footer>
+<script>
+const el = id => document.getElementById(id);
+let count = 0, total = 0;
+function update(price) {
+  total = price ? total + price : 0;
+  count = price ? count + 1 : 0;
+  el('count').textContent = count;
+  el('sum').textContent = '$' + total.toLocaleString('en-US');
+  document.querySelector('progress').value = total;
+  el('reward').textContent = total >= 400 ? 'Free shipping unlocked · $' + total + ' in cart' : '$' + (400-total) + ' away from free shipping';
+}
+document.querySelectorAll('[data-price]').forEach(b => b.onclick = () => update(Number(b.dataset.price)));
+el('reset').onclick = () => update(0);
+const dots = document.querySelectorAll('.dots button');
+dots.forEach((b,i) => b.onclick = () => {
+  dots.forEach(d => d.setAttribute('aria-pressed', String(b===d)));
+  el('bag').className = ['photo leather','photo leather right','photo leather bottom','photo'][i];
+  el('shade').textContent = b.getAttribute('aria-label');
+  el('bag').setAttribute('aria-label', el('shade').textContent + ' leather bag');
+});
+</script>
+</body></html>
