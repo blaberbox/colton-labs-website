@@ -73,3 +73,10 @@ nav .btn.sm{padding:0 11px;font-size:13px}
 .product span,small,footer{font-size:12px}
 }
 @media(max-width:370px){.logo img{display:none}.products{gap:6px}nav{gap:8px}}
+.vl label{display:flex;align-items:center;justify-content:space-between;font-size:15px;border-top:1px solid var(--line);padding-top:18px}
+.vl select{font:inherit;color:var(--blue);background:white;border-radius:10px;padding:9px;border:1px solid var(--line)}
+.vl #results{font-size:14px;margin:12px 0 0}
+.vl .tag{margin-bottom:12px}
+.answers{max-width:760px;padding-inline:22px;margin:auto;text-align:left}
+.answers h3{font-size:22px;margin-top:32px;line-height:1.25}
+.answers p{max-width:none;margin-top:10px}

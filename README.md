@@ -6,7 +6,8 @@ Static company website for Colton Labs LLC (coltonlabs.com). Plain HTML and CSS,
 
 | File | What it is |
 |---|---|
-| `index.html` | The one page: intro, apps (MorePerCart, Variant Lister), about, contact, footer |
+| `index.html` | Homepage: intro, apps (MorePerCart, Variant Lister), about, contact, footer |
+| `variant-lister.html` | Product preview, color filter demo and merchant questions. Update both pages at launch. |
 | `styles.css` | All styling |
 | `favicon.svg` | Simple "CL" icon (placeholder until a real logo exists) |
 | `robots.txt`, `sitemap.xml` | Search engine files, pointing at https://coltonlabs.com |
