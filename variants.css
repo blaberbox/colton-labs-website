@@ -1,0 +1,22 @@
+.hero{padding-block:clamp(36px,4vw,64px)}
+#preview{scroll-margin-top:24px}
+.controls,.cards,.stories{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.controls{margin-bottom:18px;color:#64594e;font-size:13px}
+select{display:block;width:100%;font:inherit;font-size:15px;color:var(--ink);padding:10px 6px;background:white;border:1px solid var(--rule);border-radius:7px;margin-top:4px}
+.cards{font-size:14px}
+.photo{border-radius:10px}
+.cards .photo{margin-bottom:5px}
+.total{margin-top:12px;padding-top:8px}
+.white{background:white}
+.edit{padding-block:7vw}
+.stories{grid-template-columns:repeat(3,1fr);gap:3%;margin-top:40px}
+h3{font:400 clamp(24px,2vw,32px)/1.15 var(--display);letter-spacing:-.02em;margin:24px 0 8px}
+p{margin-top:10px}
+@media(max-width:940px){
+.edit{width:min(90%,600px);padding-block:56px}
+.stories{grid-template-columns:1fr;gap:24px}
+}
+@media(max-width:520px){
+.controls,.cards{gap:9px;font-size:12px}
+select{font-size:13px;padding-inline:2px}
+}

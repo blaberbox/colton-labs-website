@@ -12,95 +12,103 @@
 <meta property="og:url" content="https://coltonlabs.com/variant-lister.html">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=3">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="studio.css">
+<link rel="stylesheet" href="variants.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "name": "Variant Lister | Show Shopify Variants as Separate Products", "description": "Preview Variant Lister by Colton Labs. Show colors as separate Shopify collection cards, filter by shade and keep one product record. In development.", "url": "https://coltonlabs.com/variant-lister.html", "isPartOf": {"@type": "WebSite", "name": "Colton Labs", "url": "https://coltonlabs.com/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Colton Labs", "item": "https://coltonlabs.com/"}, {"@type": "ListItem", "position": 2, "name": "Variant Lister", "item": "https://coltonlabs.com/variant-lister.html"}]}]}</script>
 </head>
-<body>
-<header>
-  <div class="wrap bar">
-    <a class="logo" href="/#top"><img src="favicon.svg" alt="">Colton<span>Labs</span></a>
-    <nav aria-label="Main">
-      <a href="/#apps">Apps</a>
-      <a href="/#about">About</a>
-      <a class="btn sm" href="/#contact">Contact</a>
-    </nav>
-  </div>
-</header>
-
-<main class="vl">
-  <div class="hero"><div class="wrap">
-    <div class="copy">
-      <span class="pill"><i></i>Variant Lister · In development</span>
-      <h1>One Shopify product.<br><em>Every color in view.</em></h1>
-      <p>Give each variant its own card in collections and search results. Keep the colors, sizes and inventory on the original product.</p>
-      <a class="btn" href="#how">How it works</a>
-    </div>
-    <div class="demo">
-      <div class="bar"><strong>Classic tee</strong><small>Collection demo</small></div>
-      <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-        <defs>
-          <linearGradient id="shade" x2="1" y2=".6"><stop stop-color="white" stop-opacity=".28"/><stop offset=".35" stop-opacity=".04"/><stop offset=".7" stop-color="white" stop-opacity=".09"/><stop offset="1" stop-opacity=".2"/></linearGradient>
-          <path id="shape" d="M45 12Q60 17 75 12L98 21Q103 23 105 29L117 54 96 64 89 52 91 111Q61 116 29 111L31 52 24 64 3 54 16 27Q18 23 22 21Z"/>
-          <symbol id="tee" viewBox="0 0 120 124">
-            <use href="#shape" fill="currentColor"/><use href="#shape" fill="url(#shade)"/>
-            <path d="M45 12Q60 17 75 12Q60 37 45 12" opacity=".38"/>
-            <path d="M42 13Q60 44 78 13M20 23Q32 33 31 52M100 23Q88 33 89 52M29 106Q60 111 91 106M6 49L26 59M114 49L94 59" fill="none" stroke="black" opacity=".15"/>
-            <path d="M30 54L40 87 30 72M89 54L76 99 90 72M37 26L25 47 30 31" opacity=".06"/>
-          </symbol>
-        </defs>
-      </svg>
-      
-      <div class="products"><div class="product" data-color="Ocean" style="color:#3374ca;--tint:#edf5ff"><svg viewBox="0 0 120 124" aria-hidden="true"><use href="#tee"/></svg><span>Ocean</span></div><div class="product" data-color="Sage" style="color:#7b9881;--tint:#eff5ef"><svg viewBox="0 0 120 124" aria-hidden="true"><use href="#tee"/></svg><span>Sage</span></div><div class="product" data-color="Clay" style="color:#cb7553;--tint:#fcf1eb"><svg viewBox="0 0 120 124" aria-hidden="true"><use href="#tee"/></svg><span>Clay</span></div></div>
-      <label>Filter by color
-        <select id="shadeFilter"><option value="">All colors</option><option>Ocean</option><option>Sage</option><option>Clay</option></select>
-      </label>
-      <p aria-live="polite" id="results">1 product · 3 color cards</p>
-    </div>
-  </div></div>
-  <script>
-    document.querySelector('#shadeFilter').onchange = function () {
-      for (const card of document.querySelectorAll('[data-color]')) {
-        card.hidden = !!this.value && card.dataset.color !== this.value;
-      }
-      document.querySelector('#results').textContent = this.value
-        ? '1 product · 1 matching card' : '1 product · 3 color cards';
-    };
-  </script>
-  <section id="how"><div class="wrap">
-    <h2>Three colors, four sizes. How many cards?</h2>
-    <p>One shirt comes in 12 variants. A single photo can hide two colors, but showing every size can fill the first screen with the same shirt. Here’s how Variant Lister is designed to handle both cases.</p>
-    <div class="apps">
-      <article class="card"><span class="tag">Group by color</span><h3>3 cards</h3>
-        <p>Show Ocean, Sage and Clay side by side. Keep the four size choices together for each color. This works well for apparel where shoppers browse by shade first.</p></article>
-      <article class="card"><span class="tag">Show every variant</span><h3>12 cards</h3>
-        <p>Give every color and size combination its own card. On a clearance page, a shopper looking for a small Sage tee can see that exact combination.</p></article>
-    </div>
-  </div></section>
-  <section class="about"><div class="wrap">
-    <h2>What’s planned for Shopify stores</h2>
-    <p>Variant Lister is still in development. The demo illustrates the planned behavior. Features may change before launch.</p>
-  </div></section>
-  <section class="answers">
-    <h2>Merchant questions</h2>
-    <h3>Will I need duplicate products?</h3>
-    <p>No. The idea is to change how variants appear in your storefront grid. You’ll still edit the original Shopify product and its variants in one place.</p>
-    <h3>What happens when a shopper filters by color?</h3>
-    <p>With the planned Shopify Search &amp; Discovery integration, selecting blue will show matching blue cards and hide other colors of the same product. Try choosing Ocean in the demo above.</p>
-    <h3>Can I choose where cards appear?</h3>
-    <p>The plan includes controls for individual collections, search results and featured collections on the home page. You could feature every shade in a new arrivals collection and keep one card per product elsewhere.</p>
-    <h3>How will sold-out variants look?</h3>
-    <p>Planned options include hiding unavailable variants, fading their cards, moving them to the end or leaving them in place.</p>
-    <h3>Can I install Variant Lister today?</h3>
-    <p>It’s still in development. We’ll add the Shopify App Store link here at launch.</p>
-    <p><a href="/#apps">See all Colton Labs apps →</a></p>
-  </section>
-</main>
-<footer>
-  <div class="wrap bar">
-    <span>&copy; 2026 Colton Labs LLC</span>
-    <span>Arizona, USA</span>
-  </div>
-</footer>
-</body>
-</html>
+<body id="top">
+<header><div class="wrap row">
+<a class="brand" href="/#top">Colton <i>Labs</i></a>
+<nav><a href="/#apps">Our apps</a><a href="/#about">About</a><a href="/#contact">Contact</a></nav>
+</div></header>
+<main>
+<section class="wrap split hero">
+<div>
+<span class="label">Shopify app &nbsp; / &nbsp; In development</span>
+<h1>Variant <i>Lister</i></h1>
+<p>Give every color a place in your Shopify collection. Shoppers can spot the burgundy bag right in the grid, even when ivory is the cover photo.</p>
+<p>Keep one product in Shopify and manage its sizes, images and inventory in one place.</p>
+<a class="btn" href="#preview">Try the collection demo <span>↓</span></a>
+</div>
+<div id="preview" class="demo">
+<span class="label">Collection preview</span>
+<h2>The top-handle bag</h2>
+<div class="controls">
+<label>Display<select id="mode">
+<option value="product">One product</option>
+<option value="color" selected>By color</option>
+<option value="size">Color and size</option>
+</select></label>
+<label>Shade<select id="filter"><option value="">All colors</option><option>Ivory</option><option>Burgundy</option><option>Forest</option><option>Espresso</option></select></label>
+</div>
+<div class="cards"></div>
+<div class="row total"><small id="count" role="status"></small><button id="reset">Reset ↻</button></div>
+</div>
+</section>
+<section class="white"><div class="wrap split">
+<div class="photo leather right bottom" role="img" aria-label="Close-up of a gold clasp on grained cognac leather"></div>
+<div><span class="label">Display options</span>
+<h2>One bag. <i>Eight variants.</i></h2>
+<p>Imagine a bag in four colors, each available in Mini and Classic. Choose the view that fits the collection.</p>
+<h3>One card for the whole style</h3>
+<p>Keep a broad accessories collection easy to scan. Show the cover photo and let shoppers explore options on the product page.</p>
+<h3>Four cards for new arrivals</h3>
+<p>Give each shade its own photo and title. Shoppers can compare Forest and Espresso side by side, then choose a size.</p>
+<h3>Eight cards for a sale</h3>
+<p>Show each size and shade together so a shopper looking for the Burgundy Mini can pick it out directly.</p>
+</div></div></section>
+<section class="wrap edit">
+<span class="label">Planned features</span>
+<h2>Curate each <i>collection.</i></h2>
+<div class="stories">
+<article><div class="photo right bottom" role="img" aria-label="Leather handbag, sunglasses and a gold watch on stone plinths"></div>
+<h3>Choose the order</h3><p>Lead with the season’s featured shade in New Arrivals. Space the other colors between watches and eyewear to show more of the range in the first row.</p></article>
+<article><div class="photo right" role="img" aria-label="Tortoiseshell sunglasses with amber lenses"></div>
+<h3>Match the photo to the finish</h3><p>Pair a frame’s image with a title like “Sunglasses · Tortoiseshell.” A shopper filtering by frame color would see only the finishes that match.</p></article>
+<article><div class="photo bottom" role="img" aria-label="Gold watch with a brown leather strap"></div>
+<h3>Handle sold-out options</h3><p>When the last gold watch sells, hide that finish or move it to the end of the grid. Keep the silver version in view while it’s available.</p></article>
+</div></section>
+<section class="wrap split faq variants">
+<div><span class="label">Merchant questions</span><h2>Before <i>launch.</i></h2></div>
+<div>
+<details open><summary>Can I install Variant Lister today?</summary><p>Variant Lister is in development. This preview uses sample products and features may change. We’ll add the Shopify App Store link here at launch.</p></details>
+<details><summary>Will I need to duplicate my products?</summary><p>No. Each card is designed to point to a variant of the original Shopify product. You’ll continue to maintain one product record.</p></details>
+<details><summary>What happens when a shopper filters by shade?</summary><p>The planned Shopify Search &amp; Discovery integration will limit cards to matching shades. In the <a href="#preview">demo</a>, select Forest and switch between color and size views to see the difference.</p></details>
+<details><summary>Where can I show variant cards?</summary><p>We’re planning controls for individual collections, featured collections on your homepage and search results. You could highlight every shade in a seasonal edit and keep a single card per style elsewhere.</p></details>
+<details><summary>What if a product has no color options?</summary><p>A single-option item like a care kit can keep its usual product card alongside the separate bag colors.</p></details>
+</div></section></main>
+<footer><div class="wrap"><div class="row"><a class="brand" href="/#apps">Explore Colton <i>Labs</i> apps →</a><a href="#top">Back to top ↑</a></div>
+<small>© 2026 Colton Labs LLC &nbsp; · &nbsp; Arizona, USA</small></div></footer>
+<script>
+const mode = document.querySelector('#mode');
+const filter = document.querySelector('#filter');
+const cards = document.querySelector('.cards');
+const shades = {Ivory:'leather', Burgundy:'leather right', Forest:'leather bottom', Espresso:''};
+function render() {
+  const colors = filter.value ? [filter.value] : Object.keys(shades);
+  if (mode.value === 'product') colors.length = 1;
+  const sizes = mode.value === 'size' ? ['Mini','Classic'] : [''];
+  cards.replaceChildren();
+  for (const color of colors) {
+    for (const size of sizes) {
+      const item = document.createElement('div');
+      const photo = document.createElement('span');
+      photo.className = 'photo ' + shades[color];
+      const title = mode.value === 'product' && !filter.value ? 'All four colors' : [color,size].filter(Boolean).join(' · ');
+      item.append(photo,title);
+      cards.append(item);
+    }
+  }
+  const n = cards.childElementCount;
+  document.querySelector('#count').textContent = '1 product · ' + n + (n === 1 ? ' card' : ' cards');
+}
+mode.onchange = filter.onchange = render;
+document.querySelector('#reset').onclick = () => {
+  mode.value = 'color';
+  filter.value = '';
+  render();
+};
+render();
+</script>
+</body></html>
