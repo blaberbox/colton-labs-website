@@ -17,6 +17,8 @@
 <link rel="stylesheet" href="variants.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "name": "Variant Lister | Show Shopify Variants as Separate Products", "description": "Preview Variant Lister by Colton Labs. Show colors as separate Shopify collection cards, filter by shade and keep one product record. In development.", "url": "https://coltonlabs.com/variant-lister.html", "isPartOf": {"@type": "WebSite", "name": "Colton Labs", "url": "https://coltonlabs.com/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Colton Labs", "item": "https://coltonlabs.com/"}, {"@type": "ListItem", "position": 2, "name": "Variant Lister", "item": "https://coltonlabs.com/variant-lister.html"}]}]}</script>
 <link rel="stylesheet" href="collection-demo.css">
+<link rel="stylesheet" href="motion/tour.css">
+<script defer src="motion/tour.js"></script>
 </head>
 <body id="top">
 <header><div class="wrap row">
@@ -63,14 +65,9 @@
 <section class="wrap edit">
 <span class="label">Planned features</span>
 <h2>Curate each <i>collection.</i></h2>
-<div class="stories">
-<article><div class="photo right bottom" role="img" aria-label="Leather handbag, sunglasses and a gold watch on stone plinths"></div>
-<h3>Choose the order</h3><p>Lead with the season’s featured shade in New Arrivals. Space the other colors between watches and eyewear to show more of the range in the first row.</p></article>
-<article><div class="photo right" role="img" aria-label="Tortoiseshell sunglasses with amber lenses"></div>
-<h3>Match the photo to the finish</h3><p>Pair a frame’s image with a title like “Sunglasses · Tortoiseshell.” A shopper filtering by frame color would see only the finishes that match.</p></article>
-<article><div class="photo bottom" role="img" aria-label="Gold watch with a brown leather strap"></div>
-<h3>Handle sold-out options</h3><p>When the last gold watch sells, hide that finish or move it to the end of the grid. Keep the silver version in view while it’s available.</p></article>
-</div></section>
+<div class="feature-pair">
+<article><figure class="reel"><img src="motion/filter.webp" alt="A Forest filter hides the ivory and burgundy cards" width="600" height="480" loading="lazy"><figcaption>Illustrative demo<button type="button">Play animation</button></figcaption></figure><h3>Follow the shopper’s filter</h3><p>Match each card to the selected shade and use title templates to distinguish sizes.</p><div class="guide-links"><a href="variant-filters.html">Filters and titles →</a></div></article>
+<article><figure class="reel"><img src="motion/order.webp" alt="The watch moves between the bags and Forest takes the lead" width="600" height="480" loading="lazy"><figcaption>Illustrative demo<button type="button">Play animation</button></figcaption></figure><h3>Set the order for each collection</h3><p>Space out similar styles, move a seasonal shade to the front and decide what happens when it sells out.</p><div class="guide-links"><a href="collection-order.html">Order and stock rules →</a></div></article></div></section>
 <section class="wrap split faq variants">
 <div><span class="label">Merchant questions</span><h2>Before <i>launch.</i></h2></div>
 <div>
