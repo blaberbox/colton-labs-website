@@ -47,3 +47,4 @@ article{border-top:1px solid #ffffff55;padding-top:24px}
 @keyframes arrive{from{opacity:0;transform:translateY(-10px)}}
 }
 @media(prefers-reduced-motion:reduce){progress::-webkit-progress-value{transition:none}}
+#auto{color:white;text-decoration:underline;padding:4px}

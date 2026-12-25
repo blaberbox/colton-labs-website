@@ -38,3 +38,32 @@ el('reset').onclick = () => {
   el('group').onchange();
 };
 updateCart();
+
+// Give the visitor control as soon as they interact with the example.
+const motion = matchMedia('(prefers-reduced-motion: reduce)');
+let tour;
+function autoplay(on) {
+  clearInterval(tour);
+  el('auto').textContent = on ? 'Stop demo' : 'Play demo';
+  if (!on) return;
+  let tick = 0;
+  function step() {
+    if (document.hidden || el('cart').hidden) return;
+    const n = tick % 48;
+    const offset = Math.max(0, Math.min(8, n-6, 44-n));
+    el('goal').value = 400 + 25 * offset;
+    added = n >= 21 && n < 34;
+    updateCart();
+    tick++;
+  }
+  step();
+  tour = setInterval(step, 250);
+}
+el('auto').onclick = () => autoplay(el('auto').textContent === 'Play demo');
+for (const id of ['goal','add','reset']) {
+  for (const event of ['pointerdown','focus','input','click']) {
+    el(id).addEventListener(event, () => autoplay(false));
+  }
+}
+motion.onchange = () => autoplay(!motion.matches);
+autoplay(!motion.matches);
