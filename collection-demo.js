@@ -36,13 +36,13 @@ function sync() {
   }
 }
 function draw(split) {
+  if (viewport.firstElementChild) viewport.scrollTop = 0;
   modes[0].setAttribute('aria-pressed',!split);
   modes[1].setAttribute('aria-pressed',split);
   const rows = products.filter((item,i)=>split || !i || item[0]!==products[0][0]);
   preview.querySelector('[role=status]').textContent = rows.length+' cards';
   viewport.innerHTML = rows.map(([name,color,image]) =>
     '<div><span class="photo '+image+'"></span>'+name+'<small>'+(!split && name===products[0][0]?'4 colors':color)+'</small></div>').join('');
-  viewport.scrollTop = 0;
   sync();
 }
 modes.forEach((button,i)=>button.onclick=()=>draw(i===1));

@@ -48,3 +48,4 @@ article{border-top:1px solid #ffffff55;padding-top:24px}
 }
 @media(prefers-reduced-motion:reduce){progress::-webkit-progress-value{transition:none}}
 #auto{color:white;text-decoration:underline;padding:4px}
+.defer-photo .photo,.defer-photo.photo{background-image:none}

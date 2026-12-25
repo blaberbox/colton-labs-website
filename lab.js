@@ -69,3 +69,16 @@ for (const id of ['goal','add','reset']) {
 }
 motion.onchange = () => autoplay(!motion.matches && !navigator.connection?.saveData);
 autoplay(!motion.matches && !navigator.connection?.saveData);
+
+// Load collection imagery shortly before it comes into view.
+const lazyPhotos = new IntersectionObserver(entries => {
+  for (const entry of entries) {
+    if (!entry.isIntersecting) continue;
+    entry.target.classList.remove('defer-photo');
+    lazyPhotos.unobserve(entry.target);
+  }
+}, {rootMargin:'420px'});
+document.querySelectorAll('.collection-demo, #about .photo').forEach(element => {
+  element.classList.add('defer-photo');
+  lazyPhotos.observe(element);
+});
