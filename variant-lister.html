@@ -16,6 +16,7 @@
 <link rel="stylesheet" href="studio.css">
 <link rel="stylesheet" href="variants.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "name": "Variant Lister | Show Shopify Variants as Separate Products", "description": "Preview Variant Lister by Colton Labs. Show colors as separate Shopify collection cards, filter by shade and keep one product record. In development.", "url": "https://coltonlabs.com/variant-lister.html", "isPartOf": {"@type": "WebSite", "name": "Colton Labs", "url": "https://coltonlabs.com/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Colton Labs", "item": "https://coltonlabs.com/"}, {"@type": "ListItem", "position": 2, "name": "Variant Lister", "item": "https://coltonlabs.com/variant-lister.html"}]}]}</script>
+<link rel="stylesheet" href="collection-demo.css">
 </head>
 <body id="top">
 <header><div class="wrap row">
@@ -48,7 +49,7 @@
 </div>
 </section>
 <section class="white"><div class="wrap split">
-<div class="photo leather right bottom" role="img" aria-label="Close-up of a gold clasp on grained cognac leather"></div>
+<div class="collection-demo"></div>
 <div><span class="label">Display options</span>
 <h2>One bag. <i>Eight variants.</i></h2>
 <p>Imagine a bag in four colors, each available in Mini and Classic. Choose the view that fits the collection.</p>
@@ -112,4 +113,5 @@ document.querySelector('#reset').onclick = () => {
 };
 render();
 </script>
+<script src="collection-demo.js"></script>
 </body></html>

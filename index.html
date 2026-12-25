@@ -16,6 +16,7 @@
 <link rel="stylesheet" href="studio.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://coltonlabs.com/#organization", "name": "Colton Labs", "legalName": "Colton Labs LLC", "url": "https://coltonlabs.com/"}, {"@type": "WebSite", "name": "Colton Labs", "url": "https://coltonlabs.com/", "publisher": {"@type": "Organization", "@id": "https://coltonlabs.com/#organization", "name": "Colton Labs", "legalName": "Colton Labs LLC", "url": "https://coltonlabs.com/"}}]}</script>
 <link rel="stylesheet" href="lab.css">
+<link rel="stylesheet" href="collection-demo.css">
 </head>
 <body id="top">
 <header><div class="wrap row">
@@ -32,7 +33,7 @@
 </div>
 <div class="console">
 <div class="row"><span class="label">Interactive app demos</span><button id="reset">Reset ↻</button></div>
-<div class="switch"><button aria-pressed="true" aria-controls="cart">MorePerCart</button><button aria-pressed="false" aria-controls="listing">Variant Lister</button></div>
+<div class="switch appswitch"><button aria-pressed="true" aria-controls="cart">MorePerCart</button><button aria-pressed="false" aria-controls="listing">Variant Lister</button></div>
 <div id="cart">
 <label for="goal">Merchant setting · Free shipping at <output id="amount">$400</output></label>
 <input id="goal" type="range" min="350" max="600" step="25" value="400">
@@ -72,12 +73,9 @@
 <div class="label">Collection merchandising &nbsp; / &nbsp; In development</div>
 <h2>Variant Lister</h2>
 <p>Give each shade its own place in a Shopify collection. Keep one product record for inventory, images and options.</p>
+<ul><li>Choose which options appear in each collection.</li><li>Match variant images and titles to shopper filters.</li><li>Reorder shades or move sold-out options to the end.</li></ul>
 <a class="line" href="variant-lister.html">Try the Variant Lister preview →</a></div>
-<div>
-<h3>Choose what gets a card</h3><p>Show each color in New Arrivals, every size and shade in Sale, and one card per product everywhere else.</p>
-<h3>Match the shopper’s filter</h3><p>Show the right image and title for each variant. When a shopper filters for green, keep Forest in view and remove the other shades.</p>
-<h3>Control order and availability</h3><p>Lead with a seasonal color. Hide sold-out options, fade their cards or move them to the end of the collection.</p>
-</div></section></div>
+<div class="collection-demo"></div></section></div>
 <section id="ideas"><div class="wrap">
 <span class="label">Future app concepts</span><h2>What we’re <i>exploring.</i></h2>
 <p>Three ideas for Shopify merchants. These are early concepts with no scheduled release.</p>
@@ -103,5 +101,6 @@
 <div class="row"><a class="mail" href="mailto:help@morepercart.com">help@morepercart.com →</a><a href="#top">Back to top ↑</a></div>
 <small>© 2026 Colton Labs LLC &nbsp; · &nbsp; Arizona, USA</small>
 </div></footer>
-<script src="lab.js"></script>
+<script src="lab.js?v=2"></script>
+<script src="collection-demo.js"></script>
 </body></html>

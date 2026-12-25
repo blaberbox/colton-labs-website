@@ -1,5 +1,5 @@
 const el = id => document.getElementById(id);
-const tabs = document.querySelectorAll('.switch button');
+const tabs = document.querySelectorAll('.appswitch button');
 tabs.forEach(tab => tab.onclick = () => {
   for (const button of tabs) {
     button.setAttribute('aria-pressed', button === tab);
