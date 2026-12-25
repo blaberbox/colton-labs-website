@@ -1,0 +1,49 @@
+.console,#ideas{background:#143832;color:white}
+.console{padding:clamp(18px,2.4vw,36px);border-radius:22px;box-shadow:0 24px 60px #18332c26;font-size:15px;background-image:radial-gradient(#ffffff12 1px,transparent 1px);background-size:16px 16px}
+.console>.row .label,#ideas .label,#ideas i,#ideas svg{color:#efd0a9}
+.switch,.tiles,.concepts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.switch{margin:16px 0 24px;background:#092922;padding:5px;border-radius:12px}
+.switch button,#add,select{padding:10px;border-radius:8px}
+.switch button:hover,#reset:hover{color:#efd0a9}
+.switch [aria-pressed=true],.switch [aria-pressed=true]:hover{background:#f8edd9;color:#143832}
+output{float:right;font-weight:bold;color:#aceed3}
+input,select{display:block;width:100%;margin:10px 0;accent-color:#8ce0bd;cursor:pointer;font:inherit}
+.console small,#ideas p{color:#d1e2dc}
+.wire{height:38px;width:2px;background:#ffffff41;margin:auto}
+.wire:before{content:'';display:block;width:8px;height:8px;border-radius:50%;background:#98f4c5;margin-left:-3px}
+.result{background:#fffdf9;color:var(--ink);padding:20px;border-radius:14px}
+.result .row{margin-top:10px}
+.result small{color:#64594e}
+progress::-webkit-progress-value{background:#237360;transition:width .4s}
+.offer{display:flex;align-items:center;gap:14px;border-top:1px solid var(--rule);margin-top:14px;padding-top:14px}
+.offer .photo{width:60px;border-radius:8px}
+#add{margin-left:auto;background:#143832;color:white;padding-inline:18px}
+.tiles{grid-template-columns:repeat(4,1fr);margin:16px 0;font-size:12px;text-align:center}
+.single div:not(:first-child){display:none}
+.tiles span{border-radius:8px;margin-bottom:6px}
+svg{display:block;margin-bottom:20px;color:#90603b}
+h3{font:26px var(--display);margin:0}
+#apps p{margin:8px 0 24px}
+#ideas{padding-block:72px}
+.concepts{grid-template-columns:repeat(3,1fr);gap:5%;margin-top:40px}
+article{border-top:1px solid #ffffff55;padding-top:24px}
+@media(max-width:940px){.concepts{grid-template-columns:1fr;gap:24px}#ideas .wrap{max-width:600px}}
+@media(max-width:520px){
+.console,.tiles{font-size:13px}
+.result{padding:13px}
+.offer,.tiles,.switch{gap:6px}
+.offer .photo{width:40px}
+#add,.switch button{padding:9px 6px}
+.tiles{grid-template-columns:1fr 1fr}
+.console small{font-size:12px}
+}
+@media(prefers-reduced-motion:no-preference){
+.wire:before{animation:flow 1.25s ease-in-out 3}
+.result,.tiles div{animation:arrive .45s ease-out backwards}
+.tiles div:nth-child(2){animation-delay:.1s}
+.tiles div:nth-child(3){animation-delay:.2s}
+.tiles div:nth-child(4){animation-delay:.3s}
+@keyframes flow{to{transform:translateY(30px)}}
+@keyframes arrive{from{opacity:0;transform:translateY(-10px)}}
+}
+@media(prefers-reduced-motion:reduce){progress::-webkit-progress-value{transition:none}}

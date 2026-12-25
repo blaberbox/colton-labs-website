@@ -20,3 +20,9 @@ p{margin-top:10px}
 .controls,.cards{gap:9px;font-size:12px}
 select{font-size:13px;padding-inline:2px}
 }
+.view{border-top:1px solid var(--rule);padding:18px 0 12px}
+@media(prefers-reduced-motion:no-preference){
+.cards>div{animation:showCard .35s ease-out backwards}
+.cards>div:nth-child(even){animation-delay:.09s}
+@keyframes showCard{from{transform:translateY(10px);opacity:0}}
+}
