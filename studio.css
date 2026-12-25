@@ -27,8 +27,8 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;paddin
 #reset{font-size:14px;padding:6px}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .grid button{font-size:clamp(13px,1.1vw,16px);text-align:left;font-weight:500}
-.photo{display:block;background:url(collection.webp) 0 0 / 201% 201%;aspect-ratio:1}
-.leather{background-image:url(leather.webp)}
+.photo{display:block;background:url(collection-grid.webp) 0 0 / 201% 201%;aspect-ratio:1}
+.leather{background-image:url(leather-grid.webp)}
 .right{background-position-x:100%}
 .bottom{background-position-y:100%}
 .grid .photo{position:relative;margin-bottom:10px;border-radius:9px}
@@ -86,3 +86,11 @@ footer .row{flex-direction:column;align-items:start;margin-bottom:18px}
 .swatches .row{padding:4px 9px}
 }
 @media(max-width:365px){nav a:nth-child(2){display:none}.grid button{font-size:11px}}
+#pair.photo{background-image:url(thumbs.webp)}
+@supports(content-visibility:auto){
+  #apps>section,.white .split,#about,.edit{content-visibility:auto;contain-intrinsic-block-size:auto 720px}
+}
+nav a{display:flex;align-items:center;min-height:44px}
+button#reset,button#auto{min-height:44px}
+@media(max-width:580px){select#mode,select#filter,select#group{font-size:16px;min-height:44px}}
+@media(max-width:365px){nav a:nth-child(2){display:flex}nav{gap:9px}.brand{font-size:20px}nav{font-size:11px}}

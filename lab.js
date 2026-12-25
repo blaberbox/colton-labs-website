@@ -41,20 +41,22 @@ updateCart();
 
 // Give the visitor control as soon as they interact with the example.
 const motion = matchMedia('(prefers-reduced-motion: reduce)');
-let tour;
+let tour, inView = false;
+new IntersectionObserver(([entry]) => { inView = entry.isIntersecting; }).observe(el("cart"));
 function autoplay(on) {
   clearInterval(tour);
   el('auto').textContent = on ? 'Stop demo' : 'Play demo';
   if (!on) return;
   let tick = 0;
   function step() {
-    if (document.hidden || el('cart').hidden) return;
+    if (!inView || document.hidden || el('cart').hidden) return;
     const n = tick % 48;
     const offset = Math.max(0, Math.min(8, n-6, 44-n));
-    el('goal').value = 400 + 25 * offset;
+    tick++;
+    if (Number(el("goal").value) === 400 + 25 * offset && added === (n >= 21 && n < 34)) return;
+    el("goal").value = 400 + 25 * offset;
     added = n >= 21 && n < 34;
     updateCart();
-    tick++;
   }
   step();
   tour = setInterval(step, 250);
@@ -65,5 +67,5 @@ for (const id of ['goal','add','reset']) {
     el(id).addEventListener(event, () => autoplay(false));
   }
 }
-motion.onchange = () => autoplay(!motion.matches);
-autoplay(!motion.matches);
+motion.onchange = () => autoplay(!motion.matches && !navigator.connection?.saveData);
+autoplay(!motion.matches && !navigator.connection?.saveData);

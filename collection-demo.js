@@ -16,7 +16,7 @@ const products = [
   ['Top-handle bag','Espresso',''],
   ['Dress watch','Gold','bottom']
 ];
-let frame, start, visible = false, enabled = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+let frame, start, visible = false, enabled = !matchMedia('(prefers-reduced-motion: reduce)').matches && !navigator.connection?.saveData;
 function animate(now) {
   if (start === undefined) {
     const fraction = viewport.scrollTop / Math.max(1, viewport.scrollHeight-viewport.clientHeight);
@@ -52,6 +52,6 @@ for (const event of ['wheel','touchstart','keydown','pointerdown','focus']) {
 }
 draw(true);
 new IntersectionObserver(([entry])=>{
-  visible=entry.isIntersecting;
+  visible=entry.isIntersecting && entry.intersectionRatio >= .25;
   sync();
 },{threshold:0.25}).observe(preview);

@@ -2,21 +2,29 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shopify collection order and stock rules | Colton Labs</title>
-<meta name="description" content="Variant Lister · In development. Lead with the seasonal color. Two bags in a row can crowd a watch off the first screen.">
+<meta name="description" content="Preview Variant Lister’s planned Shopify collection rules. See how to feature seasonal colors, mix styles and move sold-out variants down the grid.">
 <link rel="canonical" href="https://coltonlabs.com/collection-order.html"><link rel="icon" href="favicon.svg">
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="motion/tour.css">
-<script defer src="motion/tour.js"></script>
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:Inter;src:url(fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}@font-face{font-family:"DM Serif Display";font-style:normal;src:url(fonts/dm-serif-display-latin-400-normal.woff2) format("woff2");font-display:swap}@font-face{font-family:"DM Serif Display";font-style:italic;src:url(fonts/dm-serif-display-latin-400-italic.woff2) format("woff2");font-display:swap}</style>
+<link rel="stylesheet" href="motion/tour.css?v=2">
+<script defer src="motion/tour.js?v=2"></script>
+<meta property="og:title" content="Shopify collection order and stock rules | Colton Labs">
+<meta property="og:description" content="Preview Variant Lister’s planned Shopify collection rules. See how to feature seasonal colors, mix styles and move sold-out variants down the grid.">
+<meta property="og:url" content="https://coltonlabs.com/collection-order.html">
+<meta property="og:site_name" content="Colton Labs">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://coltonlabs.com/motion/order.webp">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "name": "Shopify collection order and stock rules | Colton Labs", "url": "https://coltonlabs.com/collection-order.html", "description": "Preview Variant Lister’s planned Shopify collection rules. See how to feature seasonal colors, mix styles and move sold-out variants down the grid.", "isPartOf": {"@type": "WebSite", "name": "Colton Labs", "url": "https://coltonlabs.com/"}, "breadcrumb": {"@id": "https://coltonlabs.com/collection-order.html#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://coltonlabs.com/collection-order.html#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Colton Labs", "item": "https://coltonlabs.com/"}, {"@type": "ListItem", "position": 2, "name": "Merchant guides", "item": "https://coltonlabs.com/guides.html"}, {"@type": "ListItem", "position": 3, "name": "Shopify collection order and stock rules", "item": "https://coltonlabs.com/collection-order.html"}]}]}</script>
 </head>
 <body class="tour lab">
 <header><a class="word" href="/">Colton <span>Labs</span></a><a href="variant-lister.html">Variant Lister →</a></header>
 <main>
 <section><div><small>Variant Lister · In development</small><h1>Lead with the seasonal color.</h1><p>Two bags in a row can crowd a watch off the first screen. The preview separates the colors with a watch, then moves the Forest bag into the lead.</p><p>The planned collection controls let a merchant choose a different order for each collection. A holiday edit could lead with Forest while the main catalog keeps its usual order.</p></div>
-<figure class="reel"><img src="motion/order.webp" alt="Forest moves to the first position" width="600" height="480" loading="lazy"><figcaption>Illustrative demo<button type="button">Play animation</button></figcaption></figure></section>
+<figure class="reel"><img src="motion/order.webp" alt="Forest moves to the first position" width="600" height="480" fetchpriority="high"><figcaption>Illustrative demo<button type="button" hidden>Play animation</button></figcaption></figure></section>
 <section><div><small>Planned feature</small><h2>When the last one sells.</h2><p>Forest sells out while Ivory is still available. The preview compares two options. Fade the unavailable card in place, or move it behind items shoppers can buy.</p><p>A limited edition might stay visible for reference. A clearance collection could hide sold-out shades altogether. The stock rule applies to the variant shown.</p></div>
-<figure class="reel"><img src="motion/stock.webp" alt="A sold-out shade moves down" width="600" height="480" loading="lazy"><figcaption>Illustrative demo<button type="button">Play animation</button></figcaption></figure></section>
+<figure class="reel"><img src="motion/stock.webp" alt="A sold-out shade moves down" width="600" height="480" loading="lazy"><figcaption>Illustrative demo<button type="button" hidden>Play animation</button></figcaption></figure></section>
 <aside><h2>What if a filter is active?</h2><p>Ordering applies within the matching set. If Forest is the only shade selected, moving sold-out options down should never introduce Ivory into the results.</p><p>These examples illustrate planned behavior. Features may change before launch.</p>
 <a href="variant-filters.html">Next guide · Shopify color filters and variant titles →</a></aside>
 </main>
-<footer><a href="/">← Colton Labs</a><a href="variant-lister.html#preview">Try the collection demo →</a></footer>
+<footer><a href="/">← Colton Labs</a><a href="guides.html">Merchant guides</a><a href="variant-lister.html#preview">Try the collection demo →</a></footer>
 </body></html>
