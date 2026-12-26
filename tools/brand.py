@@ -48,9 +48,13 @@ with sync_playwright() as w, TemporaryDirectory() as tmp:
     page.evaluate("document.documentElement.setAttribute('width','1024');document.documentElement.setAttribute('height','1024')")
     page.set_viewport_size({"width":1024,"height":1024})
     master = Image.open(BytesIO(page.screenshot(omit_background=True))).convert("RGBA")
-    for size, name in [(96,"favicon-96"),(180,"apple-touch-icon"),(512,"colton-labs-512")]:
+    for size, name in [(96,"favicon-96"),(180,"apple-touch-icon")]:
         master.resize((size,size),Image.Resampling.LANCZOS).save(root/(name+".png"))
     master.save(root/"favicon.ico",sizes=[(n,n) for n in (16,32,48)])
+    page.goto(base+"colton-labs.svg")
+    page.evaluate("document.documentElement.setAttribute('width','1024');document.documentElement.setAttribute('height','1024')")
+    logo = Image.open(BytesIO(page.screenshot(omit_background=True))).convert("RGBA")
+    logo.resize((512,512),Image.Resampling.LANCZOS).save(root/"colton-labs-512.png")
     page.set_viewport_size({"width":1440,"height":930})
     page.goto(base+"index.html")
     page.evaluate("document.fonts.ready")
@@ -63,7 +67,7 @@ with sync_playwright() as w, TemporaryDirectory() as tmp:
         '<div class="wash"></div>',
         '<div class="sample">We build apps<br>for <span>Shopify.</span></div>',
         f'<img class="strip" src="/preview/photos.jpg">',
-        '<div class="icons">' + ''.join(f'<img src="/favicon.svg" width="{n}">' for n in (124,64,32,16)) + '</div>'
+        '<div class="icons"><img src="/colton-labs.svg" width="96"><img src="/colton-labs-ink.svg" width="70"><img src="/colton-labs-reverse.svg" width="92" style="background:#143832;padding:10px;border-radius:14px">' + ''.join(f'<img src="/favicon.svg" width="{n}">' for n in (64,32,16)) + '</div>'
     ]
     html = f'<meta charset="utf-8"><title>Colton Labs brand guidelines · {version}</title><style>@font-face{{font-family:Inter;src:url("/fonts/inter.woff2");font-weight:100 900}}' + """
     @page{size:800px 1080px;margin:0}
@@ -73,7 +77,7 @@ with sync_playwright() as w, TemporaryDirectory() as tmp:
     section:first-child{background-size:100% 570px;background-repeat:no-repeat;background-color:#f8f5ef}
     header,footer{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ded5cb;padding-bottom:14px;font-size:13px}
     footer{position:absolute;bottom:34px;left:58px;right:58px;border:0;border-top:1px solid #ded5cb;padding:13px 0 0}
-    header strong{font:600 23px Inter;letter-spacing:-.035em}span,h2{color:#895632}
+    header img{vertical-align:middle;margin-right:6px}sup{font-size:.5em;line-height:0}header strong{font:600 23px Inter;letter-spacing:-.035em}span,h2{color:#895632}
     h1,.sample{font:600 46px/1.05 Inter;letter-spacing:-.035em;margin:30px 0 20px}
     h2{font:600 20px Inter;letter-spacing:-.02em;margin:20px 0 6px}
     p{color:#594c40;margin:6px 0 12px}
@@ -84,11 +88,11 @@ with sync_playwright() as w, TemporaryDirectory() as tmp:
     .wide,.strip,.wash,.sample,.icons{display:block;border-radius:16px;margin:18px 0 22px}
     .wide{width:100%;max-height:396px;object-fit:contain}.strip{width:82%}.wash{height:70px}
     .sample,.icons{background:#ffdeb9;padding:26px 32px}
-    .icons{display:flex;align-items:center;gap:44px;background:#e4ede4}
+    .icons{display:flex;align-items:center;gap:38px;background:#e4ede4}
     </style>"""
     for i, section in enumerate(pages):
         body = content(section).replace("</h1>","</h1>"+visuals[i],1)
-        html += f'<section><header><strong>Colton <span>Labs</span></strong>Brand guidelines · {version}</header>{body}<footer>coltonlabs.com <span>0{i+1} / 0{len(pages)}</span></footer></section>'
+        html += f'<section><header><strong><img width="32" src="/colton-labs.svg">Colton <span>Labs<sup>™</sup></span></strong>Brand guidelines · {version}</header>{body}<footer>coltonlabs.com <span>0{i+1} / 0{len(pages)}</span></footer></section>'
     file = Path(tmp)/"guide.html"
     file.write_text(html)
     page.set_viewport_size({"width":800,"height":1080})

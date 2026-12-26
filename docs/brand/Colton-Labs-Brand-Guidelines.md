@@ -1,6 +1,6 @@
 # Colton Labs brand guidelines
 
-Version 3.0 · Studio website, merchant education and marketing
+Version 3.1 · Studio website, merchant education and marketing
 
 ## Colton Labs
 
@@ -41,7 +41,7 @@ Alternate apricot #FFF0DD, mint #DFF3E9 and sky #E6EFFF for guide cards. Use pin
 
 ## Type and wordmark
 
-Set Colton Labs in upright Inter Semibold, two words on one line. Use espresso for Colton and bronze for Labs. Keep one capital C of clear space around the mark when used alone. On pine, use paper and champagne. For a single ink, use espresso or white.
+Set Colton Labs™ in upright Inter Semibold on one line. Use espresso for Colton and bronze for Labs, with a small raised ™. Place C2 on the left at 1.4 em with a 0.28 em gap. Keep a capital C of clear space around the pair. Use Colton Labs LLC in legal footers and organization data.
 
 | Element | Size | Weight | Line height |
 | --- | --- | --- | --- |
@@ -81,13 +81,15 @@ Name the task and show what changes. “A $285 bag leaves $115 to reach free shi
 
 Use one primary action. Place copy beside the demo within a 1,210 px column and stack copy first on phones. Keep 16–22 px card corners and soft borders. Write alt text for informative images and hide decorative repeats from assistive technology.
 
-## The studio icon
+## C2 Overlap
 
-Use the cream C around a champagne L on a pine square. The rounded shape and open counters keep both letters legible at tab size. Preserve the original paths and padding. Use the complete wordmark wherever space allows.
+The official Colton Labs™ symbol pairs a pine price tag (#143832) with a bronze cursor (#AF552E). The cursor crosses the edge of the tag to represent a shopper interacting with a digital storefront. Preserve the clear gap between the shapes, the hole and the cursor angle.
+
+Use colton-labs.svg on light surfaces. On pine use colton-labs-reverse.svg in cream (#FFF9ED) and champagne (#F6C68D). For one-color printing use colton-labs-ink.svg. Keep the small icon free of lettering.
 
 ### Browser and search assets
 
-The master is favicon.svg. Use favicon-96.png for a square search and browser fallback, favicon.ico for legacy tabs and apple-touch-icon.png for home screens. Use colton-labs-512.png for the organization logo. Keep these root URLs stable, public and crawlable. Google chooses when and whether to display the icon.
+Use favicon.svg on pine for tabs. Use favicon-96.png for a square search and browser fallback, favicon.ico for legacy tabs and apple-touch-icon.png for home screens. Use colton-labs-512.png for the organization logo. Keep these root URLs stable, public and crawlable. Google chooses when and whether to display the icon.
 
 ### Product boundaries
 

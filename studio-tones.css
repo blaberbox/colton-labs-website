@@ -53,3 +53,19 @@ header .brand,.tour.lab .word{font-size:clamp(21px,2.5vw,26px)}
 #preview .label{color:var(--bronze)}
 #preview select{background:#eff8f3;border-color:#b3d9c6}
 footer{background:transparent}
+
+/* C2 Overlap */
+header .brand,header .word{white-space:nowrap}
+.studio-mark{width:1.4em;height:1.4em;vertical-align:middle;margin-right:.28em}
+header sup{vertical-align:super;font:600 .5em/0 Inter,Arial,sans-serif;letter-spacing:0;margin-left:.05em}
+.tour footer .legal{flex-basis:100%;font-size:13px;color:#594c40}
+@media(max-width:420px){
+ header .brand,.tour.lab .word{font-size:19px}
+ .tour.lab header{gap:5px;font-size:12px}
+ .tour.lab header nav{display:flex;gap:10px}
+}
+@media(max-width:365px){
+ header .brand,.tour.lab .word{font-size:17px}
+ header .row{width:94%}
+ .tour.lab header{width:94%;font-size:11px}
+}
