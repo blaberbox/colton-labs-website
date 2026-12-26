@@ -1,6 +1,6 @@
 const preview = document.querySelector('.collection-demo');
 preview.innerHTML = `
-<div class="row"><span class="label">Variant Lister · Demo</span><button class="play">Play</button></div>
+<div class="row"><span class="label">Variant Lister™ · Demo</span><button class="play">Play</button></div>
 <div class="switch"><button aria-pressed="false">By product</button><button aria-pressed="true">By color</button></div>
 <div class="row"><strong>New arrivals</strong><small role="status"></small></div>
 <div class="scroll" tabindex="0" role="region" aria-label="Scroll through sample collection"></div>
