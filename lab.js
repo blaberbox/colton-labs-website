@@ -29,7 +29,7 @@ el('add').onclick = () => { added = !added; updateCart(); };
 el('group').onchange = () => {
   const split = el('group').selectedIndex === 1;
   document.querySelector('.tiles').classList.toggle('single', !split);
-  el('status').textContent = (split ? '4 cards' : '1 card') + ' · 1 product record';
+  el('status').textContent = (split ? '4 listings' : '1 listing') + ' · 1 product';
 };
 const colors = document.querySelectorAll('.tones button');
 function chooseShade(index) {

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Colton Labs | Shopify Apps for Cart Upsells and Product Variants</title>
-<meta name="description" content="Explore MorePerCart for Shopify upsells and cart rewards, and preview Variant Lister for showing product colors as separate collection cards.">
+<meta name="description" content="See how MorePerCart suggests matching items and rewards shoppers. Try Variant Lister to show every color of one Shopify product side by side.">
 <link rel="canonical" href="https://coltonlabs.com/">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
 <link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg">
@@ -25,6 +25,7 @@
 <script defer src="motion/tour.js?v=2"></script>
 <link rel="stylesheet" href="guides.css?v=brand2">
 <link rel="stylesheet" href="studio-tones.css?v=c2">
+<link rel="stylesheet" href="studio-links.css">
 <script defer src="logo-motion.js"></script>
 </head>
 <body id="top">
@@ -37,7 +38,7 @@
 <div>
 <span class="label">Shopify app studio &nbsp; / &nbsp; Arizona</span>
 <h1>We build apps<br>for <i>Shopify.</i></h1>
-<p>Help shoppers find the right color, discover matching products and unlock cart rewards.</p>
+<p>Show every bag color on one page. Suggest sunglasses that match. Tell shoppers how close they are to free shipping.</p>
 <a class="btn" href="#apps">Explore our apps ↓</a>
 <div class="still-life" aria-hidden="true">
   <span class="photo"></span><span class="photo right"></span><span class="photo bottom"></span>
@@ -49,10 +50,10 @@
 <div id="cart">
 <label for="goal">Free shipping at <output id="amount">$400</output></label>
 <input id="goal" type="range" min="350" max="600" step="25" value="400">
-<small>The first offer adjusts to the shipping goal. <button id="auto">Stop demo</button></small>
+<small>The cart suggests an item that gets you free shipping. <button id="auto">Stop demo</button></small>
 <div class="wire"></div>
 <div class="result">
-<span class="label">Cart drawer</span>
+<span class="label">Shopping cart</span>
 <div class="bag-row">
 <span id="bag" class="photo mini" role="img" aria-label="Burgundy leather bag"></span>
 <div><strong>Leather bag</strong><small id="shade">Burgundy</small></div>
@@ -68,60 +69,61 @@
 <div class="offer"><span id="pair" class="photo right"></span><div><strong id="pick"></strong><small id="price"></small></div><button id="add">Add</button></div>
 </div></div>
 <div id="listing" hidden>
-<label for="group">Merchant setting · Group variants by</label>
+<label for="group">Show one listing per</label>
 <select id="group"><option>Product</option><option selected>Color</option></select>
 <small>One Shopify product · Four colors · Two sizes</small>
 <div class="wire"></div>
 <div class="result"><span class="label">Shopper view &nbsp; / &nbsp; Collection</span>
 <div class="tiles"><div><span class="photo leather"></span>Ivory</div><div><span class="photo leather right"></span>Burgundy</div><div><span class="photo leather bottom"></span>Forest</div><div><span class="photo"></span>Espresso</div></div>
-<small role="status" id="status">4 cards · 1 product record</small></div></div>
+<small role="status" id="status">4 listings · 1 product</small></div></div>
 </div>
 </section>
 <div id="apps">
 <section class="wrap split">
 <div><img src="morepercart.svg" data-loop="morepercart.gif" width="64" height="64" alt="" style="display:block;margin-bottom:16px">
-<div class="label">Cart upsells &nbsp; / &nbsp; Coming soon</div>
+<div class="label">Shopping cart &nbsp; / &nbsp; Coming soon</div>
 <h2>MorePerCart™</h2>
-<p>A $285 cart needs $115 more for free shipping at $400. MorePerCart™ puts a qualifying add-on first and shows how close the shopper is to the next reward.</p>
-<p>Build mix-and-match bundles, offer gift tiers and compare attributed sales by offer.</p><a class="line" href="morepercart.html">Explore MorePerCart™ →</a><br><a class="line" href="https://morepercart.com/">Visit MorePerCart.com →</a></div>
-<figure class="reel"><img src="motion/bundle.webp" alt="A shopper builds a three-piece set and saves 15%" width="600" height="480" loading="lazy"><figcaption>Illustrative demo<button type="button" hidden>Play animation</button></figcaption></figure></section>
+<p>A shopper adds a $285 bag. Shipping is free at $400. MorePerCart™ suggests $145 sunglasses and shows that adding them unlocks free shipping.</p>
+<p>Offer a discount on a set, give shoppers a free gift or see which suggestions lead to orders.</p><a class="line" href="morepercart.html">Explore MorePerCart™ →</a><br><a class="line" href="https://morepercart.com/">Visit MorePerCart.com →</a></div>
+<figure class="reel"><img src="motion/bundle.webp" alt="A shopper builds a three-piece set and saves 15%" width="600" height="480" loading="lazy"><figcaption>Store example<button type="button" hidden>Play animation</button></figcaption></figure></section>
 <section class="wrap split variants">
 <div><img src="variant-lister.svg" data-loop="variant-lister.gif" width="64" height="64" alt="" style="display:block;margin-bottom:16px">
-<div class="label">Collection merchandising &nbsp; / &nbsp; In development</div>
+<div class="label">Product colors &nbsp; / &nbsp; In development</div>
 <h2>Variant Lister™</h2>
-<p>Give each shade its own place in a Shopify collection. Keep one product record for inventory, images and options.</p>
-<ul><li>Choose which options appear in each collection.</li><li>Match variant images and titles to shopper filters.</li><li>Reorder shades or move sold-out options to the end.</li></ul>
+<p>Sell one bag in four colors? Show all four side by side. You still manage one product in Shopify.</p>
+<ul><li>Show all four colors in New Arrivals and just one in your main collection.</li><li>When a shopper picks green, show the green bag and its name.</li><li>Put a favorite color first or move sold-out colors to the end.</li></ul>
 <a class="line" href="variant-lister.html">Try the Variant Lister™ preview →</a></div>
 <div class="collection-demo defer-photo"></div></section></div>
 <section class="wrap hub"><span class="label">Merchant guides</span><div class="row"><h2>Run the <i>numbers.</i></h2><a class="line" href="guides.html">See all guides →</a></div><div class="routes"><a href="shipping-calculator.html"><svg aria-hidden="true" viewBox="0 0 300 114"><rect width="300" height="114" rx="12" fill="#0b1530"/><g><rect x="34" y="53" width="232" height="8" rx="4" fill="#35517e"/><rect x="34" y="53" width="162" height="8" rx="4" fill="#b5f4cc"/><circle cx="196" cy="57" r="10" fill="#ffffff"/><path d="M249 28v59m0-59 24 9-24 9" stroke="#ffffff" stroke-width="3" fill="none"/></g></svg><b>Calculator</b><strong>Free shipping calculator</strong><span>See how much more a shopper would need to spend to cover your shipping cost.</span><em>Try the calculator →</em></a>
-<a href="variant-planning.html"><svg aria-hidden="true" viewBox="0 0 300 114"><rect width="300" height="114" rx="12" fill="#0b1530"/><g><rect x="36" y="23" rx="6" width="48" height="68" fill="#bcdcff"/><path d="M45 77h30m-30 6h17" stroke="#fff" stroke-width="2"/><rect x="96" y="23" rx="6" width="48" height="68" fill="#0071e3"/><path d="M105 77h30m-30 6h17" stroke="#fff" stroke-width="2"/><rect x="156" y="23" rx="6" width="48" height="68" fill="#b5f4cc"/><path d="M165 77h30m-30 6h17" stroke="#fff" stroke-width="2"/><rect x="216" y="23" rx="6" width="48" height="68" fill="#ff7a1a"/><path d="M225 77h30m-30 6h17" stroke="#fff" stroke-width="2"/></g></svg><b>Calculator</b><strong>Plan a collection grid</strong><span>Compare card counts by style, color and size before you publish.</span><em>Count cards →</em></a>
-<a href="gift-campaign.html"><svg aria-hidden="true" viewBox="0 0 300 114"><rect width="300" height="114" rx="12" fill="#0b1530"/><g><path d="M60 37h76v16H60zM66 56h64v36H66zM166 37h76v16h-76zM172 56h64v36h-64z" fill="#e8f3ff"/><path d="M98 92V35c-32 0-14-29 0 0 14-29 32 0 0 0M204 92V35c-32 0-14-29 0 0 14-29 32 0 0 0" fill="none" stroke="#0071e3" stroke-width="5"/></g></svg><b>Playbook</b><strong>Run a gift campaign</strong><span>Plan the thresholds, stock checks and returns for a seasonal offer.</span><em>See the checklist →</em></a>
+<a href="variant-planning.html"><svg aria-hidden="true" viewBox="0 0 300 114"><rect width="300" height="114" rx="12" fill="#0b1530"/><g><rect x="36" y="23" rx="6" width="48" height="68" fill="#bcdcff"/><path d="M45 77h30m-30 6h17" stroke="#fff" stroke-width="2"/><rect x="96" y="23" rx="6" width="48" height="68" fill="#0071e3"/><path d="M105 77h30m-30 6h17" stroke="#fff" stroke-width="2"/><rect x="156" y="23" rx="6" width="48" height="68" fill="#b5f4cc"/><path d="M165 77h30m-30 6h17" stroke="#fff" stroke-width="2"/><rect x="216" y="23" rx="6" width="48" height="68" fill="#ff7a1a"/><path d="M225 77h30m-30 6h17" stroke="#fff" stroke-width="2"/></g></svg><b>Calculator</b><strong>Plan a collection page</strong><span>See how one bag can appear once, once per color or once per size and color.</span><em>Compare layouts →</em></a>
+<a href="gift-campaign.html"><svg aria-hidden="true" viewBox="0 0 300 114"><rect width="300" height="114" rx="12" fill="#0b1530"/><g><path d="M60 37h76v16H60zM66 56h64v36H66zM166 37h76v16h-76zM172 56h64v36h-64z" fill="#e8f3ff"/><path d="M98 92V35c-32 0-14-29 0 0 14-29 32 0 0 0M204 92V35c-32 0-14-29 0 0 14-29 32 0 0 0" fill="none" stroke="#0071e3" stroke-width="5"/></g></svg><b>Checklist</b><strong>Offer a free gift</strong><span>Choose how much shoppers need to spend and test what happens if they remove an item.</span><em>See the checklist →</em></a>
 </div></section>
 <section id="ideas"><div class="wrap">
 <span class="label">Future app concepts</span><h2>What we’re <i>exploring.</i></h2>
-<p>Three ideas for Shopify merchants. These are early concepts with no scheduled release.</p>
-<div class="concepts"><article><svg aria-hidden="true" viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M9 6h30v36H9zM15 16l3 3 6-7M28 16h5M15 26h18M15 34h11"/></svg><h3>Catalog Check</h3><p>Flag missing variant photos, inconsistent color names and broken size labels before a collection goes live.</p></article><article><svg aria-hidden="true" viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M6 40h36M11 34V23h6v11M23 34V13h6v21M35 34V6h6v28"/></svg><h3>Restock Queue</h3><p>Let shoppers request a specific size and color. Rank restock requests by variant so buyers can see which combinations to reorder.</p></article><article><svg aria-hidden="true" viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M5 9h38v30H5zM5 17h38M24 17v22M11 25h7M11 31h4M30 26h7M30 32h9"/></svg><h3>Margin Preview</h3><p>Estimate what a promotion leaves after product costs, gifts and shipping. Compare two reward thresholds before publishing an offer.</p></article></div></div></section><section id="about" class="split">
+<p>We’re considering these three ideas. None has a release date yet.</p>
+<div class="concepts"><article><svg aria-hidden="true" viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M9 6h30v36H9zM15 16l3 3 6-7M28 16h5M15 26h18M15 34h11"/></svg><h3>Catalog Check</h3><p>Spot a green bag with no photo or a size listed as both “Small” and “S” before shoppers see it.</p></article><article><svg aria-hidden="true" viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M6 40h36M11 34V23h6v11M23 34V13h6v21M35 34V6h6v28"/></svg><h3>Restock Queue</h3><p>Let shoppers request a sold-out size and color. See which combinations people want most.</p></article><article><svg aria-hidden="true" viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M5 9h38v30H5zM5 17h38M24 17v22M11 25h7M11 31h4M30 26h7M30 32h9"/></svg><h3>Margin Preview</h3><p>Compare two offers. How much would you keep after paying for the products, gifts and shipping?</p></article></div></div></section><section id="about" class="split">
 <div class="photo leather right bottom defer-photo" role="img" aria-label="Gold clasp and grain of a cognac leather handbag"></div>
 <div><span class="label">About Colton Labs</span>
 <h2>Small details.<br><i>Better shopping.</i></h2>
-<p>Colton Labs is an independent software studio in Arizona. We design for the moments when a shopper has a question. Does it come in another shade? What goes with it? How close am I to free shipping?</p>
-<p>Our apps bring those answers into the collection and the cart, where shoppers make their choices.</p>
+<p>We’re an independent software studio in Arizona. We build Shopify apps that answer everyday shopping questions.</p>
+<p>What other colors can I buy? What goes with this bag? How much more do I need for free shipping?</p>
 </div>
 </section>
 <section class="wrap split faq">
 <h2>For <i>merchants.</i></h2>
 <div>
-<details open><summary>Which app should I start with?</summary><p>Choose MorePerCart™ for product pairings, bundles and rewards. If customers miss colors or finishes on collection pages, explore Variant Lister™.</p></details>
+<details open><summary>Which app should I start with?</summary><p>Try MorePerCart™ to suggest matching products or offer a gift. Explore Variant Lister™ to show shoppers every color without making them open each product.</p></details>
 <details><summary>When can I install the apps?</summary><p>MorePerCart™ is coming soon. <a href="https://morepercart.com/#waitlist">Join the waitlist</a> for launch updates. Variant Lister™ is still in development.</p></details>
-<details><summary>What will the apps cost?</summary><p>Both apps will offer a free plan and a 14-day free trial on paid plans. MorePerCart™ paid plans start at $9 per month and Variant Lister™ at $9.99 per month, in USD.</p></details>
+<details><summary>What will the apps cost?</summary><p>Both apps will have a free plan and a 14-day trial on paid plans. Monthly prices start at $9 for MorePerCart™ and $9.99 for Variant Lister™. All prices are in US dollars.</p></details>
 </div>
 </section>
 </main>
+<div class="studio-links" role="navigation" aria-label="Colton Labs and apps"><a href="https://coltonlabs.com/"><img src="colton-labs.svg" data-loop="colton-labs.gif" alt="" width="32" height="32" style="flex:none;display:block">Colton Labs™</a><a href="https://morepercart.com/"><img src="morepercart.svg" data-loop="morepercart.gif" alt="" width="32" height="32" style="flex:none;display:block">MorePerCart™</a><a href="https://coltonlabs.com/variant-lister.html"><img src="variant-lister.svg" data-loop="variant-lister.gif" alt="" width="32" height="32" style="flex:none;display:block">Variant Lister™</a></div>
 <footer id="contact"><div class="wrap">
 <span class="label">MorePerCart™ support</span>
 <div class="row"><a class="mail" href="mailto:help@morepercart.com">help@morepercart.com →</a><a href="#top">Back to top ↑</a></div>
 <small>© 2026 Colton Labs LLC &nbsp; · &nbsp; Arizona, USA</small>
 </div></footer>
-<script src="lab.js?v=6"></script>
+<script src="lab.js?v=7"></script>
 <script src="collection-demo.js?v=4"></script>
 </body></html>

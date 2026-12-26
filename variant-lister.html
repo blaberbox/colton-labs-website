@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Variant Lister | Show Shopify Variants as Separate Products</title>
-<meta name="description" content="Preview Variant Lister by Colton Labs. Show colors as separate Shopify collection cards, filter by shade and keep one product record. In development.">
+<meta name="description" content="See four colors of one bag side by side. Try the Variant Lister demo for Shopify, filter by color and show each size separately. In development.">
 <link rel="canonical" href="https://coltonlabs.com/variant-lister.html">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
 <link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <meta property="og:title" content="Variant Lister | Show Shopify Variants as Separate Products">
-<meta property="og:description" content="Preview Variant Lister by Colton Labs. Show colors as separate Shopify collection cards, filter by shade and keep one product record. In development.">
+<meta property="og:description" content="See four colors of one bag side by side. Try the Variant Lister demo for Shopify, filter by color and show each size separately. In development.">
 <meta property="og:url" content="https://coltonlabs.com/variant-lister.html">
 <meta property="og:type" content="website">
 
@@ -19,11 +19,12 @@
 <link rel="stylesheet" href="brand.css?v=brand2">
 <link rel="stylesheet" href="studio.css?v=brand2">
 <link rel="stylesheet" href="variants.css?v=brand2">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "name": "Variant Lister | Show Shopify Variants as Separate Products", "description": "Preview Variant Lister by Colton Labs. Show colors as separate Shopify collection cards, filter by shade and keep one product record. In development.", "url": "https://coltonlabs.com/variant-lister.html", "isPartOf": {"@type": "WebSite", "name": "Colton Labs", "url": "https://coltonlabs.com/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Colton Labs", "item": "https://coltonlabs.com/"}, {"@type": "ListItem", "position": 2, "name": "Variant Lister", "item": "https://coltonlabs.com/variant-lister.html"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "name": "Variant Lister | Show Shopify Variants as Separate Products", "description": "See four colors of one bag side by side. Try the Variant Lister demo for Shopify, filter by color and show each size separately. In development.", "url": "https://coltonlabs.com/variant-lister.html", "isPartOf": {"@type": "WebSite", "name": "Colton Labs", "url": "https://coltonlabs.com/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Colton Labs", "item": "https://coltonlabs.com/"}, {"@type": "ListItem", "position": 2, "name": "Variant Lister", "item": "https://coltonlabs.com/variant-lister.html"}]}]}</script>
 <link rel="stylesheet" href="collection-demo.css?v=brand2">
 <link rel="stylesheet" href="motion/tour.css?v=brand2">
 <script defer src="motion/tour.js?v=2"></script>
 <link rel="stylesheet" href="studio-tones.css?v=c2">
+<link rel="stylesheet" href="studio-links.css">
 <script defer src="logo-motion.js"></script>
 </head>
 <body id="top">
@@ -34,24 +35,24 @@
 <main>
 <section class="wrap split hero">
 <div>
-<img src="variant-lister.svg" data-loop="variant-lister.gif" width="64" height="64" alt="" style="display:block;margin-bottom:16px"><span class="label">Shopify merchandising app &nbsp; / &nbsp; In development</span>
+<img src="variant-lister.svg" data-loop="variant-lister.gif" width="64" height="64" alt="" style="display:block;margin-bottom:16px"><span class="label">Shopify collections &nbsp; / &nbsp; In development</span>
 <h1>Variant <i>Lister™</i></h1>
-<p>We’re building a Shopify app that turns product variants into separate collection cards. Shoppers can spot the burgundy bag right in the grid, even when ivory is the cover photo.</p>
-<p>Keep one product in Shopify and manage its sizes, images and inventory in one place.</p>
-<a class="btn" href="#preview">Try the collection demo <span>↓</span></a>
+<p>Sell a bag in four colors? Variant Lister™ will let shoppers see all four side by side, even if your main photo shows only the ivory bag.</p>
+<p>You’ll still manage one product in Shopify, with all its photos, sizes and stock in one place.</p>
+<a class="btn" href="#preview">Try the demo <span>↓</span></a>
 </div>
 <div id="preview" class="demo">
 <span class="label">Interactive app demo</span>
-<h2>Merchant settings</h2>
+<h2>Choose what shoppers see</h2>
 <div class="controls">
 <label>Display<select id="mode">
 <option value="product">One product</option>
 <option value="color" selected>By color</option>
 <option value="size">Color and size</option>
 </select></label>
-<label>Shade<select id="filter"><option value="">All colors</option><option>Ivory</option><option>Burgundy</option><option>Forest</option><option>Espresso</option></select></label>
+<label>Color<select id="filter"><option value="">All colors</option><option>Ivory</option><option>Burgundy</option><option>Forest</option><option>Espresso</option></select></label>
 </div>
-<div class="label view">Collection output · One Shopify product</div>
+<div class="label view">Shopper view · One bag</div>
 <div class="cards"></div>
 <div class="row total"><small id="count" role="status"></small><button id="reset">Reset ↻</button></div>
 </div>
@@ -59,30 +60,31 @@
 <section class="white"><div class="wrap split">
 <div class="collection-demo"></div>
 <div><span class="label">Display options</span>
-<h2>One bag. <i>Eight variants.</i></h2>
-<p>Imagine a bag in four colors, each available in Mini and Classic. Choose the view that fits the collection.</p>
-<h3>One card for the whole style</h3>
-<p>Keep a broad accessories collection easy to scan. Show the cover photo and let shoppers explore options on the product page.</p>
-<h3>Four cards for new arrivals</h3>
-<p>Give each shade its own photo and title. Shoppers can compare Forest and Espresso side by side, then choose a size.</p>
-<h3>Eight cards for a sale</h3>
-<p>Show each size and shade together so a shopper looking for the Burgundy Mini can pick it out directly.</p>
+<h2>One bag. <i>Four colors. Two sizes.</i></h2>
+<p>A listing is the photo and name shoppers see on a collection page. Here are three ways to show the same bag.</p>
+<h3>One listing for the bag</h3>
+<p>Show one photo. Shoppers open the bag to choose their color and size.</p>
+<h3>Four listings for new arrivals</h3>
+<p>Show each color separately. Shoppers compare Forest and Espresso side by side, then choose a size.</p>
+<h3>Eight listings for a sale</h3>
+<p>Show both sizes in every color. Shoppers can go straight to the Burgundy Mini.</p>
 </div></div></section>
 <section class="wrap edit">
 <span class="label">Planned features</span>
-<h2>Curate each <i>collection.</i></h2>
-<p><a class="line" href="variant-planning.html">Calculate your collection size →</a></p><div class="feature-pair">
-<article><figure class="reel"><img src="motion/filter.webp" alt="A Forest filter hides the ivory and burgundy cards" width="600" height="480" loading="lazy"><figcaption>Illustrative demo<button type="button" hidden>Play animation</button></figcaption></figure><h3>Follow the shopper’s filter</h3><p>Match each card to the selected shade and use title templates to distinguish sizes.</p><div class="guide-links"><a href="variant-filters.html">Filters and titles →</a></div></article>
-<article><figure class="reel"><img src="motion/order.webp" alt="The watch moves between the bags and Forest takes the lead" width="600" height="480" loading="lazy"><figcaption>Illustrative demo<button type="button" hidden>Play animation</button></figcaption></figure><h3>Set the order for each collection</h3><p>Space out similar styles, move a seasonal shade to the front and decide what happens when it sells out.</p><div class="guide-links"><a href="collection-order.html">Order and stock rules →</a></div></article></div></section>
+<h2>Plan each <i>collection.</i></h2>
+<p><a class="line" href="variant-planning.html">Count your listings →</a></p><div class="feature-pair">
+<article><figure class="reel"><img src="motion/filter.webp" alt="A Forest filter hides the ivory and burgundy cards" width="600" height="480" loading="lazy"><figcaption>Store example<button type="button" hidden>Play animation</button></figcaption></figure><h3>Show only the color shoppers pick</h3><p>Someone picks Forest? Show the green bag. Add “Mini” to its name so they can spot the smaller size.</p><div class="guide-links"><a href="variant-filters.html">Filters and titles →</a></div></article>
+<article><figure class="reel"><img src="motion/order.webp" alt="The watch moves between the bags and Forest takes the lead" width="600" height="480" loading="lazy"><figcaption>Store example<button type="button" hidden>Play animation</button></figcaption></figure><h3>Set the order for each collection</h3><p>Put Forest first for the holidays. If it sells out, move it behind colors that are still available.</p><div class="guide-links"><a href="collection-order.html">Order and stock rules →</a></div></article></div></section>
 <section class="wrap split faq variants">
 <div><span class="label">Merchant questions</span><h2>Before <i>launch.</i></h2></div>
 <div>
 <details open><summary>Can I install Variant Lister™ today?</summary><p>Variant Lister™ is in development. This preview uses sample products and features may change. We’ll add the Shopify App Store link here at launch.</p></details>
-<details><summary>Will I need to duplicate my products?</summary><p>No. Each card is designed to point to a variant of the original Shopify product. You’ll continue to maintain one product record.</p></details>
-<details><summary>What happens when a shopper filters by shade?</summary><p>The planned Shopify Search &amp; Discovery integration will limit cards to matching shades. In the <a href="#preview">demo</a>, select Forest and switch between color and size views to see the difference.</p></details>
-<details><summary>Where can I show variant cards?</summary><p>We’re planning controls for individual collections, featured collections on your homepage and search results. You could highlight every shade in a seasonal edit and keep a single card per style elsewhere.</p></details>
-<details><summary>What if a product has no color options?</summary><p>A single-option item like a care kit can keep its usual product card alongside the separate bag colors.</p></details>
+<details><summary>Will I need to duplicate my products?</summary><p>No. Four colors can appear separately on the page while you manage just one bag in Shopify.</p></details>
+<details><summary>What happens when a shopper filters by shade?</summary><p>We plan to show only matching colors using Shopify Search &amp; Discovery. In the <a href="#preview">demo</a>, pick Forest. Show both sizes or just one photo for that color.</p></details>
+<details><summary>Where can I show each color separately?</summary><p>We’re planning this for collections, featured collections on your homepage and search results. Show all the colors in New Arrivals and just one photo per style elsewhere.</p></details>
+<details><summary>What if a product has no color options?</summary><p>A care kit with no color choices can still appear once, alongside the different bag colors.</p></details>
 </div></section></main>
+<div class="studio-links" role="navigation" aria-label="Colton Labs and apps"><a href="https://coltonlabs.com/"><img src="colton-labs.svg" data-loop="colton-labs.gif" alt="" width="32" height="32" style="flex:none;display:block">Colton Labs™</a><a href="https://morepercart.com/"><img src="morepercart.svg" data-loop="morepercart.gif" alt="" width="32" height="32" style="flex:none;display:block">MorePerCart™</a><a href="https://coltonlabs.com/variant-lister.html"><img src="variant-lister.svg" data-loop="variant-lister.gif" alt="" width="32" height="32" style="flex:none;display:block">Variant Lister™</a></div>
 <footer><div class="wrap"><div class="row"><a class="brand" href="/#apps">Explore Colton <i>Labs</i> apps →</a><a href="#top">Back to top ↑</a></div>
 <small>© 2026 Colton Labs LLC &nbsp; · &nbsp; Arizona, USA</small></div></footer>
 <script>
@@ -106,7 +108,7 @@ function render() {
     }
   }
   const n = cards.childElementCount;
-  document.querySelector('#count').textContent = '1 product · ' + n + (n === 1 ? ' card' : ' cards');
+  document.querySelector('#count').textContent = '1 product · ' + n + (n === 1 ? ' listing' : ' listings');
 }
 mode.onchange = filter.onchange = render;
 document.querySelector('#reset').onclick = () => {

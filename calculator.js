@@ -26,8 +26,8 @@ function update() {
     fraction = target ? x/target : 0;
   } else {
     const cards = x*y;
-    headline = fmt.format(cards)+' color '+(cards===1?'card':'cards');
-    detail = fmt.format(x)+' by style · '+fmt.format(cards*z)+' by color and size. Grouping by color keeps '+fmt.format(cards*(z-1))+' size repeats out of the grid.';
+    headline = fmt.format(cards)+(cards===1?' listing by color':' listings by color');
+    detail = 'Show each style once for '+fmt.format(x)+' total. Show every color and size separately for '+fmt.format(cards*z)+' total.';
     fraction = 1/z;
   }
   const number = document.createElement('b');
