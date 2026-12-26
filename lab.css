@@ -22,7 +22,7 @@ progress::-webkit-progress-value{background:#237360;transition:width .4s}
 .single div:not(:first-child){display:none}
 .tiles span{border-radius:8px;margin-bottom:6px}
 svg{display:block;margin-bottom:20px;color:#90603b}
-h3{font:26px var(--display);margin:0}
+h3{font:600 26px/1.15 var(--display);margin:0}
 #apps p{margin:8px 0 24px}
 #ideas{padding-block:72px}
 .concepts{grid-template-columns:repeat(3,1fr);gap:5%;margin-top:40px}

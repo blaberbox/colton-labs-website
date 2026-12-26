@@ -1,6 +1,6 @@
 .reel{margin:0;background:white;border:1px solid #1c34451a;border-radius:20px;overflow:hidden;box-shadow:0 14px 44px #1d273910;min-width:0;color:#1c2932}
 .reel img{display:block;width:100%;height:auto}
-.reel figcaption{display:flex;align-items:center;justify-content:space-between;padding:6px 5%;font:500 13px/1.4 Arial,sans-serif;background:#f4f6f7;gap:10px}
+.reel figcaption{display:flex;align-items:center;justify-content:space-between;padding:6px 5%;font:500 13px/1.4 Inter,Arial,sans-serif;background:#f4f6f7;gap:10px}
 .reel button{cursor:pointer;font:inherit;border:none;color:#225274;background:transparent;padding:12px 0;text-decoration:underline;text-underline-offset:3px}
 .reel button:hover{color:#122d40}
 .tour{--tone:#005fc6;--line:#dae1ea;background:#f7f9fc;color:#17212d;font:17px/1.65 Inter,Arial,sans-serif;margin:0}
@@ -16,7 +16,7 @@
 .tour section{display:grid;grid-template-columns:1fr 1.06fr;gap:7%;align-items:center;padding:clamp(46px,6vw,86px) 0;border-bottom:1px solid var(--line)}
 .tour :is(h1,h2){font-size:clamp(36px,4.5vw,66px);line-height:1.05;letter-spacing:-.05em;margin:18px 0}
 .tour h2{font-size:clamp(32px,3.6vw,50px)}
-.lab :is(h1,h2,.word){font-family:"DM Serif Display",Georgia,serif;font-weight:400;letter-spacing:-.035em}
+.lab :is(h1,h2,.word){font-family:Inter,Arial,sans-serif;font-weight:600;letter-spacing:-.03em;line-height:1.07}
 .tour small{color:var(--tone);font-size:12px;text-transform:uppercase;letter-spacing:.12em;font-weight:bold}
 .tour p{color:#505761;margin:16px 0;text-wrap:pretty}
 .tour section:nth-child(2) figure{order:-1}
@@ -49,3 +49,5 @@
 .tour .word{display:block;line-height:44px}
 .tour h1,.tour h2{text-wrap:balance}
 @media(max-width:580px){.tour section{padding-block:36px}.tour .intro{padding-bottom:0}.tour h1{font-size:38px}.tour p{font-size:16px}}
+.lab .word{letter-spacing:-.02em}
+.lab h1{letter-spacing:-.04em}
