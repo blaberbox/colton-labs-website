@@ -1,19 +1,41 @@
-/* Colton Labs editorial colors sit alongside the shared product palette. */
-:root{--cream:#faf6ef;--bronze:#87512c;--pine:#143832}
-body,.tour.lab{background:var(--cream)}
-header{background:#fffdf9e6}
-body>main{background:radial-gradient(ellipse 64% 680px at 88% 0,#bce8dbad,transparent 85%),radial-gradient(ellipse 58% 670px at 7% 300px,#ffd8ad80,transparent 89%)}
-.tour.lab main{background:none}
-.tour.lab{background:radial-gradient(ellipse 72% 720px at 100% 0,#d6f1e7,transparent),linear-gradient(#fff4e6,#faf6ef 820px)}
-.tour.lab header{background:transparent}
-.hero{background:none}
-.hero>div:first-child>.label,.hub .label,.edit>.label,.faq .label,.lab main small{color:var(--bronze)}
-.hero h1 i{color:#0066cc}
-@supports(background-clip:text){
-.hero h1 i{background:linear-gradient(110deg,#005ec4 10%,#007576 92%);background-clip:text;color:transparent}
+/* Restore the original studio typography outside the embedded app interfaces. */
+@font-face{font-family:"DM Serif Display";src:url(fonts/dm-serif-display-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"DM Serif Display";font-style:italic;src:url(fonts/dm-serif-display-latin-400-italic.woff2) format("woff2");font-display:swap}
+:root{
+  --display:"DM Serif Display",Georgia,serif;
+  --bronze:#895632;--pine:#143832;--ink:#251d17;--rule:#ded5cb;
+  --accent:var(--bronze);--paper:#f8f5ef
 }
-@media(forced-colors:active){.hero h1 i{color:CanvasText}}
-.hero .btn{box-shadow:0 8px 22px -10px #0058bd99}
+body,.tour.lab{color:var(--ink);background:var(--paper)}
+header{background:#fcf8f1}
+body>main{background:radial-gradient(ellipse 70% 800px at 10% 0,#ffdeb9,transparent 85%),radial-gradient(ellipse 65% 760px at 100% 340px,#a2c5ae,transparent 90%)}
+.tour.lab main{background:none}
+.tour.lab{--tone:var(--bronze);background:radial-gradient(ellipse 65% 740px at 100% 0,#c5decd,transparent),linear-gradient(#ffead1,#f8f5ef 820px)}
+.tour.lab header,.hero{background:transparent}
+.brand,.lab .word,h1,h2,h3,.tour.lab :is(h1,h2),.routes strong,.mail{
+  font-family:var(--display);font-weight:400;letter-spacing:-.035em;color:var(--ink)
+}
+header .brand,.tour.lab .word{font-size:clamp(21px,3vw,30px)}
+.brand i,.lab .word span,h1 i,h2 i,.mail i{font-style:italic;color:var(--bronze)}
+.hero h1{font-size:clamp(51px,6.05vw,84px);line-height:1.02}
+.hero p,p{color:#594c40}
+.hero{padding-block:clamp(48px,5vw,82px)}
+.btn{background:var(--ink)}
+.btn:hover{background:#65432c}
+.hero>div:first-child>.label,.hub .label,.edit>.label,.faq .label,.lab main small{color:var(--bronze)}
+.still-life{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:36px;max-width:490px}
+.still-life .photo{border-radius:13px;box-shadow:0 8px 22px -12px #4f321d66}
+.console{background-color:var(--pine);background-image:radial-gradient(#ffffff12 1px,transparent 1px);background-size:16px 16px}
+.console .result .label{color:var(--bronze)}
+#add{background:var(--pine)}
+#ideas{background:var(--pine)}
+#ideas h2,#ideas h3{color:white}
+@media(max-width:940px){
+ .hero h1{font-size:clamp(40px,12.2vw,74px)}
+ .still-life{margin-top:24px;gap:8px}
+ .hero{padding-block:34px;gap:28px}
+}
+@media(max-width:365px){header .brand{font-size:19px}}
 #about,.tour .calc{background:var(--pine)}
 #about i,#about .label,.tour .calc small,.tour .calc output b{color:#f6d19e}
 .tour .calc input{background:#215248}
@@ -29,7 +51,7 @@ body>main{background:radial-gradient(ellipse 64% 680px at 88% 0,#bce8dbad,transp
 .routes a:nth-child(2) svg g rect:nth-of-type(3){fill:#559377}
 .routes a:nth-child(2) svg g rect:nth-of-type(4){fill:#946444}
 .routes a b{color:var(--pine)}
-.routes a em{color:#0054aa}
+.routes a em{color:#674327}
 #preview{background:#fffdfa;box-shadow:0 22px 60px -24px #6a442f60}
 #preview .label{color:var(--bronze)}
 #preview select{background:#eff8f3;border-color:#b3d9c6}
