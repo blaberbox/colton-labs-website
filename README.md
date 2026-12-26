@@ -8,8 +8,8 @@ Static company website for Colton Labs LLC (coltonlabs.com). Plain HTML and CSS,
 |---|---|
 | `index.html` | Homepage: intro, apps (MorePerCart, Variant Lister), about, contact, footer |
 | `variant-lister.html` | Product preview, color filter demo and merchant questions. Update both pages at launch. |
-| `styles.css` | All styling |
-| `favicon.svg` | Simple "CL" icon (placeholder until a real logo exists) |
+| `brand.css`, `studio.css`, `studio-tones.css` | Shared tokens, studio layout and final studio theme |
+| `favicon.svg` | Master CL monogram for browser and search icons |
 | `robots.txt`, `sitemap.xml` | Search engine files, pointing at https://coltonlabs.com |
 | `.nojekyll` | Tells GitHub Pages to serve files as they are |
 | `CNAME` | Added once coltonlabs.com DNS points at GitHub Pages |
@@ -34,10 +34,9 @@ Preview locally: `python3 -m http.server 8000` in this folder, then open http://
 ## Open items
 
 1. Company contact email to show on the page (not given yet). The page shows MorePerCart's support email only.
-2. Real logo (favicon is a placeholder).
-3. Privacy Policy and Terms pages: not added. MorePerCart has its own on morepercart.com. Variant Lister will need them before its App Store listing.
-4. App Store links once the apps are listed.
-5. "LLC" in the footer and About text: Colton Labs LLC formation was filed Dec 24 2026, approval expected around Dec 29 2026.
+2. Privacy Policy and Terms pages: not added. MorePerCart has its own on morepercart.com. Variant Lister will need them before its App Store listing.
+3. App Store links once the apps are listed.
+4. "LLC" in the footer and About text: Colton Labs LLC formation was filed Dec 24 2026, approval expected around Dec 29 2026.
 
 ## Log
 
@@ -47,4 +46,6 @@ Preview locally: `python3 -m http.server 8000` in this folder, then open http://
 
 [Markdown](docs/brand/Colton-Labs-Brand-Guidelines.md) · [Visual guide (PDF)](docs/brand/Colton-Labs-Brand-Guidelines.pdf)
 
-Use the version 2 master guide for all three brands. Keep [brand.css](brand.css) in sync with the MorePerCart website.
+Follow the v3 studio guide and [repository instructions](AGENTS.md). The product sites share Inter and the foundation in [brand.css](brand.css). Keep the warm Colton Labs theme in [studio-tones.css](studio-tones.css).
+
+Run `python tools/brand.py` from the root with Pillow, Playwright and Chromium installed to export the icons and five-page PDF from the SVG, homepage and Markdown. The exporter expects the five guide sections in order. Review every rendered page and commit the exports alongside the sources. The public website requires no build step.
