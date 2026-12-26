@@ -1,27 +1,27 @@
-.console,#ideas{background:#143832;color:white}
+.console,#ideas{background:var(--cl-navy);color:white}
 .console{padding:clamp(18px,2.4vw,36px);border-radius:22px;box-shadow:0 24px 60px #18332c26;font-size:15px;background-image:radial-gradient(#ffffff12 1px,transparent 1px);background-size:16px 16px}
-.console>.row .label,#ideas .label,#ideas i,#ideas svg{color:#efd0a9}
+.console>.row .label,#ideas .label,#ideas i,#ideas svg{color:#bcdcff}
 .switch,.tiles,.concepts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.switch{margin:16px 0 24px;background:#092922;padding:5px;border-radius:12px}
+.switch{margin:16px 0 24px;background:var(--cl-navy);padding:5px;border-radius:12px}
 .switch button,#add,select{padding:10px;border-radius:8px}
-.switch button:hover,#reset:hover{color:#efd0a9}
-.switch [aria-pressed=true],.switch [aria-pressed=true]:hover{background:#f8edd9;color:#143832}
-output{float:right;font-weight:bold;color:#aceed3}
-input,select{display:block;width:100%;margin:10px 0;accent-color:#8ce0bd;cursor:pointer;font:inherit}
-.console small,#ideas p{color:#d1e2dc}
+.switch button:hover,#reset:hover{color:#bcdcff}
+.switch [aria-pressed=true],.switch [aria-pressed=true]:hover{background:#e8f3ff;color:var(--cl-navy)}
+output{float:right;font-weight:bold;color:#bcdcff}
+input,select{display:block;width:100%;margin:10px 0;accent-color:#bcdcff;cursor:pointer;font:inherit}
+.console small,#ideas p{color:#dae7fc}
 .wire{height:38px;width:2px;background:#ffffff41;margin:auto}
-.wire:before{content:'';display:block;width:8px;height:8px;border-radius:50%;background:#98f4c5;margin-left:-3px}
-.result{background:#fffdf9;color:var(--ink);padding:20px;border-radius:14px}
+.wire:before{content:'';display:block;width:8px;height:8px;border-radius:50%;background:#bcdcff;margin-left:-3px}
+.result{background:var(--cl-white);color:var(--ink);padding:20px;border-radius:14px}
 .result .row{margin-top:10px}
-.result small{color:#64594e}
-progress::-webkit-progress-value{background:#237360;transition:width .4s}
+.result small{color:var(--cl-muted)}
+progress::-webkit-progress-value{background:var(--cl-success);transition:width .4s}
 .offer{display:flex;align-items:center;gap:14px;border-top:1px solid var(--rule);margin-top:14px;padding-top:14px}
 .offer .photo{width:60px;border-radius:8px}
-#add{margin-left:auto;background:#143832;color:white;padding-inline:18px}
+#add{margin-left:auto;background:var(--cl-navy);color:white;padding-inline:18px}
 .tiles{grid-template-columns:repeat(4,1fr);margin:16px 0;font-size:12px;text-align:center}
 .single div:not(:first-child){display:none}
 .tiles span{border-radius:8px;margin-bottom:6px}
-svg{display:block;margin-bottom:20px;color:#90603b}
+svg{display:block;margin-bottom:20px;color:var(--cl-link)}
 h3{font:600 26px/1.15 var(--display);margin:0}
 #apps p{margin:8px 0 24px}
 #ideas{padding-block:72px}
@@ -49,3 +49,24 @@ article{border-top:1px solid #ffffff55;padding-top:24px}
 @media(prefers-reduced-motion:reduce){progress::-webkit-progress-value{transition:none}}
 #auto{color:white;text-decoration:underline;padding:4px}
 .defer-photo .photo,.defer-photo.photo{background-image:none}
+
+#add{background:var(--cl-blue)}
+#apps section:first-child svg{color:var(--cl-orange)}
+#apps .variants svg{color:var(--cl-navy);background:var(--cl-mint);border-radius:12px;padding:6px}
+
+.hero{background:none}
+.console{background:white;border:1px solid #e6e8ef;color:var(--cl-ink);box-shadow:0 18px 60px #0b15300e}
+.console>.row .label,.console #auto,.console output,.console #reset:hover{color:var(--cl-link)}
+.console small{color:var(--cl-muted)}
+.appswitch{background:var(--cl-mist)}
+.appswitch button:hover{color:var(--cl-link)}
+.appswitch [aria-pressed=true],.appswitch [aria-pressed=true]:hover{background:var(--cl-navy);color:white}
+.appswitch button:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;background:var(--cl-orange)}
+.appswitch button:last-child:before{background:var(--cl-mint);box-shadow:inset 0 0 0 1px #08744c55}
+.console input{accent-color:var(--cl-blue)}
+.console .wire{background:var(--cl-rule)}
+.console .wire:before{background:var(--cl-blue)}
+.console .result{background:#f7f9fc}
+.console select{border:1px solid var(--cl-rule);color:var(--cl-ink);background:white}
+.console #reward{color:var(--cl-success)}
+@media(max-width:365px){.appswitch button{font-size:12px}}

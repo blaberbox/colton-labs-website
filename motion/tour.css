@@ -3,22 +3,22 @@
 .reel figcaption{display:flex;align-items:center;justify-content:space-between;padding:6px 5%;font:500 13px/1.4 Inter,Arial,sans-serif;background:#f4f6f7;gap:10px}
 .reel button{cursor:pointer;font:inherit;border:none;color:#225274;background:transparent;padding:12px 0;text-decoration:underline;text-underline-offset:3px}
 .reel button:hover{color:#122d40}
-.tour{--tone:#005fc6;--line:#dae1ea;background:#f7f9fc;color:#17212d;font:17px/1.65 Inter,Arial,sans-serif;margin:0}
-.tour.lab{--tone:#86532a;--line:#ddd3c4;background:#faf7f0;color:#27211c}
+.tour{--tone:var(--cl-link);--line:var(--cl-rule);background:var(--cl-mist);color:#17212d;font:17px/1.65 Inter,Arial,sans-serif;margin:0}
+.tour.lab{--tone:var(--cl-link);--line:var(--cl-rule);background:var(--cl-mist);color:var(--cl-navy)}
 .tour *{box-sizing:border-box}
 .tour :is(header,main,footer){width:min(89%,1140px);margin:auto}
 .tour header,.tour footer,.guide-links{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:24px 0;font-size:15px}
 .tour header{border-bottom:1px solid var(--line)}
-.tour a,.guide-links a{color:var(--tone,#005fc6);font-weight:600;text-decoration:none}
+.tour a,.guide-links a{color:var(--tone,var(--cl-link));font-weight:600;text-decoration:none}
 .tour a:hover,.guide-links a:hover{text-decoration:underline}
 .tour .word{font-size:24px;letter-spacing:-1px;color:inherit}
 .tour .word span{color:var(--tone)}
 .tour section{display:grid;grid-template-columns:1fr 1.06fr;gap:7%;align-items:center;padding:clamp(46px,6vw,86px) 0;border-bottom:1px solid var(--line)}
 .tour :is(h1,h2){font-size:clamp(36px,4.5vw,66px);line-height:1.05;letter-spacing:-.05em;margin:18px 0}
 .tour h2{font-size:clamp(32px,3.6vw,50px)}
-.lab :is(h1,h2,.word){font-family:Inter,Arial,sans-serif;font-weight:600;letter-spacing:-.03em;line-height:1.07}
+.lab :is(h1,h2,.word){font-family:var(--cl-font);font-weight:600;letter-spacing:-.03em;line-height:1.07}
 .tour small{color:var(--tone);font-size:12px;text-transform:uppercase;letter-spacing:.12em;font-weight:bold}
-.tour p{color:#505761;margin:16px 0;text-wrap:pretty}
+.tour p{color:var(--cl-muted);margin:16px 0;text-wrap:pretty}
 .tour section:nth-child(2) figure{order:-1}
 .tour aside{padding:50px 0;border-bottom:1px solid var(--line)}
 .tour aside p{max-width:72ch}
@@ -38,7 +38,7 @@
 .reel.arrive{animation:slide-in .6s ease-out}
 }
 .feature-pair{display:grid;grid-template-columns:1fr 1fr;gap:36px}
-.feature-pair .guide-links{--tone:#81502b;padding-top:0}
+.feature-pair .guide-links{--tone:var(--cl-link);padding-top:0}
 @media(max-width:940px){.feature-pair{grid-template-columns:100%}}
 
 .reel,#demo{position:relative}
@@ -51,3 +51,7 @@
 @media(max-width:580px){.tour section{padding-block:36px}.tour .intro{padding-bottom:0}.tour h1{font-size:38px}.tour p{font-size:16px}}
 .lab .word{letter-spacing:-.02em}
 .lab h1{letter-spacing:-.04em}
+
+.tour.lab{color:var(--cl-ink)}
+.lab :is(h1,h2,.word){color:var(--cl-navy)}
+.lab .word span{color:var(--cl-blue)}

@@ -46,3 +46,5 @@ Preview locally: `python3 -m http.server 8000` in this folder, then open http://
 ## Brand guidelines
 
 [Markdown](docs/brand/Colton-Labs-Brand-Guidelines.md) · [Visual guide (PDF)](docs/brand/Colton-Labs-Brand-Guidelines.pdf)
+
+Use the version 2 master guide for all three brands. Keep [brand.css](brand.css) in sync with the MorePerCart website.

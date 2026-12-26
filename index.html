@@ -14,13 +14,14 @@
 
 <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <style>@font-face{font-family:Inter;src:url(fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}</style>
-<link rel="stylesheet" href="studio.css?v=inter1">
+<link rel="stylesheet" href="brand.css?v=brand2">
+<link rel="stylesheet" href="studio.css?v=brand2">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://coltonlabs.com/#organization", "name": "Colton Labs", "legalName": "Colton Labs LLC", "url": "https://coltonlabs.com/"}, {"@type": "WebSite", "name": "Colton Labs", "url": "https://coltonlabs.com/", "publisher": {"@type": "Organization", "@id": "https://coltonlabs.com/#organization", "name": "Colton Labs", "legalName": "Colton Labs LLC", "url": "https://coltonlabs.com/"}}]}</script>
-<link rel="stylesheet" href="lab.css?v=inter1"><noscript><style>.defer-photo.photo{background-image:url(leather-grid.webp)}</style></noscript>
-<link rel="stylesheet" href="collection-demo.css">
-<link rel="stylesheet" href="motion/tour.css?v=inter1">
+<link rel="stylesheet" href="lab.css?v=brand2"><noscript><style>.defer-photo.photo{background-image:url(leather-grid.webp)}</style></noscript>
+<link rel="stylesheet" href="collection-demo.css?v=brand2">
+<link rel="stylesheet" href="motion/tour.css?v=brand2">
 <script defer src="motion/tour.js?v=2"></script>
-<link rel="stylesheet" href="guides.css?v=inter1">
+<link rel="stylesheet" href="guides.css?v=brand2">
 </head>
 <body id="top">
 <header><div class="wrap row">
@@ -30,21 +31,21 @@
 <main>
 <section class="wrap split hero">
 <div>
-<span class="label">Colton Labs &nbsp; / &nbsp; Software studio</span>
+<span class="label">Shopify app studio</span>
 <h1>We build apps<br>for <i>Shopify.</i></h1>
-<p>Help shoppers find the right variant and see what unlocks a reward. Watch how a shipping goal changes the offer in the cart.</p>
-<a class="btn" href="#apps">Explore both apps ↓</a>
+<p>Help shoppers find the right color, discover matching products and unlock cart rewards.</p>
+<a class="btn" href="#apps">Explore our apps ↓</a>
 </div>
 <div class="console">
-<div class="row"><span class="label">Interactive app demos</span><button id="reset">Reset ↻</button></div>
+<div class="row"><span class="label">App preview</span><button id="reset">Reset ↻</button></div>
 <div class="switch appswitch"><button aria-pressed="true" aria-controls="cart">MorePerCart</button><button aria-pressed="false" aria-controls="listing">Variant Lister</button></div>
 <div id="cart">
-<label for="goal">Merchant setting · Free shipping at <output id="amount">$400</output></label>
+<label for="goal">Free shipping at <output id="amount">$400</output></label>
 <input id="goal" type="range" min="350" max="600" step="25" value="400">
 <small>The first offer adjusts to the shipping goal. <button id="auto">Stop demo</button></small>
 <div class="wire"></div>
 <div class="result">
-<span class="label">Shopper view &nbsp; / &nbsp; Cart drawer</span>
+<span class="label">Cart drawer</span>
 <div class="row"><span id="items">Leather bag</span><b id="sum">$285</b></div>
 <progress max="400" value="285" aria-label="Shipping reward"></progress>
 <div id="reward" role="status"></div>
@@ -76,9 +77,9 @@
 <ul><li>Choose which options appear in each collection.</li><li>Match variant images and titles to shopper filters.</li><li>Reorder shades or move sold-out options to the end.</li></ul>
 <a class="line" href="variant-lister.html">Try the Variant Lister preview →</a></div>
 <div class="collection-demo defer-photo"></div></section></div>
-<section class="wrap hub"><span class="label">Merchant guides</span><div class="row"><h2>Run the <i>numbers.</i></h2><a class="line" href="guides.html">See all guides →</a></div><div class="routes"><a href="shipping-calculator.html"><svg aria-hidden="true" viewBox="0 0 300 114"><rect width="300" height="114" rx="12" fill="#143832"/><g><rect x="34" y="53" width="232" height="8" rx="4" fill="#41655f"/><rect x="34" y="53" width="162" height="8" rx="4" fill="#b3e4c9"/><circle cx="196" cy="57" r="10" fill="#ffda99"/><path d="M249 28v59m0-59 24 9-24 9" stroke="#ffda99" stroke-width="3" fill="none"/></g></svg><b>Calculator</b><strong>Set a shipping goal</strong><span>Estimate the extra spend needed to cover a shipping subsidy.</span><em>Try the numbers →</em></a>
-<a href="variant-planning.html"><svg aria-hidden="true" viewBox="0 0 300 114"><rect width="300" height="114" rx="12" fill="#143832"/><g><rect x="36" y="23" rx="6" width="48" height="68" fill="#d8b68f"/><path d="M45 77h30m-30 6h17" stroke="#fff" stroke-width="2"/><rect x="96" y="23" rx="6" width="48" height="68" fill="#b55e44"/><path d="M105 77h30m-30 6h17" stroke="#fff" stroke-width="2"/><rect x="156" y="23" rx="6" width="48" height="68" fill="#66867b"/><path d="M165 77h30m-30 6h17" stroke="#fff" stroke-width="2"/><rect x="216" y="23" rx="6" width="48" height="68" fill="#af8b59"/><path d="M225 77h30m-30 6h17" stroke="#fff" stroke-width="2"/></g></svg><b>Calculator</b><strong>Plan a collection grid</strong><span>Compare card counts by style, color and size before you publish.</span><em>Count cards →</em></a>
-<a href="gift-campaign.html"><svg aria-hidden="true" viewBox="0 0 300 114"><rect width="300" height="114" rx="12" fill="#143832"/><g><path d="M60 37h76v16H60zM66 56h64v36H66zM166 37h76v16h-76zM172 56h64v36h-64z" fill="#fae2bf"/><path d="M98 92V35c-32 0-14-29 0 0 14-29 32 0 0 0M204 92V35c-32 0-14-29 0 0 14-29 32 0 0 0" fill="none" stroke="#cb8357" stroke-width="5"/></g></svg><b>Playbook</b><strong>Run a gift campaign</strong><span>Plan the thresholds, stock checks and returns for a seasonal offer.</span><em>See the checklist →</em></a>
+<section class="wrap hub"><span class="label">Merchant guides</span><div class="row"><h2>Run the <i>numbers.</i></h2><a class="line" href="guides.html">See all guides →</a></div><div class="routes"><a href="shipping-calculator.html"><svg aria-hidden="true" viewBox="0 0 300 114"><rect width="300" height="114" rx="12" fill="#0b1530"/><g><rect x="34" y="53" width="232" height="8" rx="4" fill="#35517e"/><rect x="34" y="53" width="162" height="8" rx="4" fill="#b5f4cc"/><circle cx="196" cy="57" r="10" fill="#ffffff"/><path d="M249 28v59m0-59 24 9-24 9" stroke="#ffffff" stroke-width="3" fill="none"/></g></svg><b>Calculator</b><strong>Set a shipping goal</strong><span>Estimate the extra spend needed to cover a shipping subsidy.</span><em>Try the numbers →</em></a>
+<a href="variant-planning.html"><svg aria-hidden="true" viewBox="0 0 300 114"><rect width="300" height="114" rx="12" fill="#0b1530"/><g><rect x="36" y="23" rx="6" width="48" height="68" fill="#bcdcff"/><path d="M45 77h30m-30 6h17" stroke="#fff" stroke-width="2"/><rect x="96" y="23" rx="6" width="48" height="68" fill="#0071e3"/><path d="M105 77h30m-30 6h17" stroke="#fff" stroke-width="2"/><rect x="156" y="23" rx="6" width="48" height="68" fill="#b5f4cc"/><path d="M165 77h30m-30 6h17" stroke="#fff" stroke-width="2"/><rect x="216" y="23" rx="6" width="48" height="68" fill="#ff7a1a"/><path d="M225 77h30m-30 6h17" stroke="#fff" stroke-width="2"/></g></svg><b>Calculator</b><strong>Plan a collection grid</strong><span>Compare card counts by style, color and size before you publish.</span><em>Count cards →</em></a>
+<a href="gift-campaign.html"><svg aria-hidden="true" viewBox="0 0 300 114"><rect width="300" height="114" rx="12" fill="#0b1530"/><g><path d="M60 37h76v16H60zM66 56h64v36H66zM166 37h76v16h-76zM172 56h64v36h-64z" fill="#e8f3ff"/><path d="M98 92V35c-32 0-14-29 0 0 14-29 32 0 0 0M204 92V35c-32 0-14-29 0 0 14-29 32 0 0 0" fill="none" stroke="#0071e3" stroke-width="5"/></g></svg><b>Playbook</b><strong>Run a gift campaign</strong><span>Plan the thresholds, stock checks and returns for a seasonal offer.</span><em>See the checklist →</em></a>
 </div></section>
 <section id="ideas"><div class="wrap">
 <span class="label">Future app concepts</span><h2>What we’re <i>exploring.</i></h2>
