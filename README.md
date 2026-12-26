@@ -42,3 +42,7 @@ Preview locally: `python3 -m http.server 8000` in this folder, then open http://
 ## Log
 
 - 2026-12-24: repo created, first version of the one-page site published on GitHub Pages.
+
+## Brand guidelines
+
+[Markdown](docs/brand/Colton-Labs-Brand-Guidelines.md) · [Visual guide (PDF)](docs/brand/Colton-Labs-Brand-Guidelines.pdf)
