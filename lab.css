@@ -95,3 +95,8 @@ article{border-top:1px solid #ffffff55;padding-top:24px}
 .tones button{width:34px;height:36px}
 .tones button:before{width:19px;height:19px}
 }
+
+.appswitch button:before{display:none}
+.appswitch button{display:flex;align-items:center;justify-content:center;gap:5px}
+.appswitch [aria-pressed=true] img:last-of-type,.appswitch [aria-pressed=false] img:first-of-type{display:none}
+@media(max-width:420px){.appswitch button{padding-inline:2px;font-size:11px}.appswitch img{width:19px;height:19px}}

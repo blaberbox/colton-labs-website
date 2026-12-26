@@ -19,16 +19,17 @@
 <link rel="stylesheet" href="brand.css?v=brand2">
 <link rel="stylesheet" href="studio.css?v=brand2">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://coltonlabs.com/#organization", "name": "Colton Labs", "legalName": "Colton Labs LLC", "logo": "https://coltonlabs.com/colton-labs-512.png", "url": "https://coltonlabs.com/"}, {"@type": "WebSite", "name": "Colton Labs", "url": "https://coltonlabs.com/", "publisher": {"@type": "Organization", "@id": "https://coltonlabs.com/#organization", "name": "Colton Labs", "legalName": "Colton Labs LLC", "logo": "https://coltonlabs.com/colton-labs-512.png", "url": "https://coltonlabs.com/"}}]}</script>
-<link rel="stylesheet" href="lab.css?v=mix1"><noscript><style>.defer-photo.photo{background-image:url(leather-grid.webp)}</style></noscript>
+<link rel="stylesheet" href="lab.css?v=logos1"><noscript><style>.defer-photo.photo{background-image:url(leather-grid.webp)}</style></noscript>
 <link rel="stylesheet" href="collection-demo.css?v=brand2">
 <link rel="stylesheet" href="motion/tour.css?v=brand2">
 <script defer src="motion/tour.js?v=2"></script>
 <link rel="stylesheet" href="guides.css?v=brand2">
 <link rel="stylesheet" href="studio-tones.css?v=c2">
+<script defer src="logo-motion.js"></script>
 </head>
 <body id="top">
 <header><div class="wrap row">
-<a class="brand" href="#top"><img class="studio-mark" src="colton-labs.svg" width="36" height="36" alt="">Colton <i>Labs<sup>™</sup></i></a>
+<a class="brand" href="#top"><img class="studio-mark" data-loop="colton-labs.gif" src="colton-labs.svg" width="36" height="36" alt="">Colton <i>Labs<sup>™</sup></i></a>
 <nav><a href="#apps">Our apps</a><a href="guides.html">Guides</a><a href="#contact">Contact</a></nav>
 </div></header>
 <main>
@@ -44,7 +45,7 @@
 </div>
 <div class="console">
 <div class="row"><span class="label">App preview</span><button id="reset">Reset ↻</button></div>
-<div class="switch appswitch"><button aria-pressed="true" aria-controls="cart">MorePerCart™</button><button aria-pressed="false" aria-controls="listing">Variant Lister™</button></div>
+<div class="switch appswitch"><button aria-pressed="true" aria-controls="cart"><img src="morepercart.svg" data-loop="morepercart.gif" width="24" height="24" alt="" style=""><img src="morepercart-reverse.svg" data-loop="morepercart-reverse.gif" width="24" height="24" alt="" style="">MorePerCart™</button><button aria-pressed="false" aria-controls="listing"><img src="variant-lister.svg" data-loop="variant-lister.gif" width="24" height="24" alt="" style=""><img src="variant-lister-reverse.svg" data-loop="variant-lister-reverse.gif" width="24" height="24" alt="" style="">Variant Lister™</button></div>
 <div id="cart">
 <label for="goal">Free shipping at <output id="amount">$400</output></label>
 <input id="goal" type="range" min="350" max="600" step="25" value="400">
@@ -78,14 +79,14 @@
 </section>
 <div id="apps">
 <section class="wrap split">
-<div><svg aria-hidden="true" viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 8h6l6 23h22l5-17H12M20 39a2 2 0 1 1-4 0 2 2 0 1 1 4 0M38 39a2 2 0 1 1-4 0 2 2 0 1 1 4 0M22 24l5-5 4 3 7-8"/></svg>
+<div><img src="morepercart.svg" data-loop="morepercart.gif" width="64" height="64" alt="" style="display:block;margin-bottom:16px">
 <div class="label">Cart upsells &nbsp; / &nbsp; Coming soon</div>
 <h2>MorePerCart™</h2>
 <p>A $285 cart needs $115 more for free shipping at $400. MorePerCart™ puts a qualifying add-on first and shows how close the shopper is to the next reward.</p>
 <p>Build mix-and-match bundles, offer gift tiers and compare attributed sales by offer.</p><a class="line" href="morepercart.html">Explore MorePerCart™ →</a><br><a class="line" href="https://morepercart.com/">Visit MorePerCart.com →</a></div>
 <figure class="reel"><img src="motion/bundle.webp" alt="A shopper builds a three-piece set and saves 15%" width="600" height="480" loading="lazy"><figcaption>Illustrative demo<button type="button" hidden>Play animation</button></figcaption></figure></section>
 <section class="wrap split variants">
-<div><svg aria-hidden="true" viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M5 5h15v15H5zM28 5h15v15H28zM5 28h15v15H5zM28 28h15v15H28z"/></svg>
+<div><img src="variant-lister.svg" data-loop="variant-lister.gif" width="64" height="64" alt="" style="display:block;margin-bottom:16px">
 <div class="label">Collection merchandising &nbsp; / &nbsp; In development</div>
 <h2>Variant Lister™</h2>
 <p>Give each shade its own place in a Shopify collection. Keep one product record for inventory, images and options.</p>
