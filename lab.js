@@ -13,7 +13,7 @@ function updateCart() {
   const price = glasses ? 145 : 340;
   const total = 285 + (added ? price : 0);
   el('amount').value = '$' + goal;
-  el('items').textContent = added ? 'Cart · 2 items' : 'Leather bag';
+  el('items').textContent = added ? 'Cart · 2 items' : 'Cart · 1 item';
   el('sum').textContent = '$' + total;
   const bar = document.querySelector('progress');
   bar.max = goal;
@@ -31,7 +31,17 @@ el('group').onchange = () => {
   document.querySelector('.tiles').classList.toggle('single', !split);
   el('status').textContent = (split ? '4 cards' : '1 card') + ' · 1 product record';
 };
+const colors = document.querySelectorAll('.tones button');
+function chooseShade(index) {
+  colors.forEach((button,i) => button.setAttribute('aria-pressed', i === index));
+  const shade = colors[index].getAttribute('aria-label');
+  el('shade').textContent = shade;
+  el('bag').className = ['photo mini ivory','photo mini','photo mini forest','photo espresso'][index];
+  el('bag').setAttribute('aria-label', shade + ' leather bag');
+}
+colors.forEach((button,index) => button.onclick = () => { autoplay(false); chooseShade(index); });
 el('reset').onclick = () => {
+  chooseShade(1);
   el('goal').value = 400;
   el('goal').oninput();
   el('group').selectedIndex = 1;

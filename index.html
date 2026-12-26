@@ -17,11 +17,12 @@
 <link rel="stylesheet" href="brand.css?v=brand2">
 <link rel="stylesheet" href="studio.css?v=brand2">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://coltonlabs.com/#organization", "name": "Colton Labs", "legalName": "Colton Labs LLC", "url": "https://coltonlabs.com/"}, {"@type": "WebSite", "name": "Colton Labs", "url": "https://coltonlabs.com/", "publisher": {"@type": "Organization", "@id": "https://coltonlabs.com/#organization", "name": "Colton Labs", "legalName": "Colton Labs LLC", "url": "https://coltonlabs.com/"}}]}</script>
-<link rel="stylesheet" href="lab.css?v=brand2"><noscript><style>.defer-photo.photo{background-image:url(leather-grid.webp)}</style></noscript>
+<link rel="stylesheet" href="lab.css?v=mix1"><noscript><style>.defer-photo.photo{background-image:url(leather-grid.webp)}</style></noscript>
 <link rel="stylesheet" href="collection-demo.css?v=brand2">
 <link rel="stylesheet" href="motion/tour.css?v=brand2">
 <script defer src="motion/tour.js?v=2"></script>
 <link rel="stylesheet" href="guides.css?v=brand2">
+<link rel="stylesheet" href="studio-tones.css">
 </head>
 <body id="top">
 <header><div class="wrap row">
@@ -31,7 +32,7 @@
 <main>
 <section class="wrap split hero">
 <div>
-<span class="label">Shopify app studio</span>
+<span class="label">Shopify app studio &nbsp; / &nbsp; Arizona</span>
 <h1>We build apps<br>for <i>Shopify.</i></h1>
 <p>Help shoppers find the right color, discover matching products and unlock cart rewards.</p>
 <a class="btn" href="#apps">Explore our apps ↓</a>
@@ -46,7 +47,16 @@
 <div class="wire"></div>
 <div class="result">
 <span class="label">Cart drawer</span>
-<div class="row"><span id="items">Leather bag</span><b id="sum">$285</b></div>
+<div class="bag-row">
+<span id="bag" class="photo mini" role="img" aria-label="Burgundy leather bag"></span>
+<div><strong>Leather bag</strong><small id="shade">Burgundy</small></div>
+<div class="tones" role="group" aria-label="Leather bag color">
+<button aria-label="Ivory" aria-pressed="false" style="--swatch:#eedec5"></button>
+<button aria-label="Burgundy" aria-pressed="true" style="--swatch:#782936"></button>
+<button aria-label="Forest" aria-pressed="false" style="--swatch:#285548"></button>
+<button aria-label="Espresso" aria-pressed="false" style="--swatch:#503125"></button>
+</div></div>
+<div class="row"><span id="items">Cart · 1 item</span><b id="sum">$285</b></div>
 <progress max="400" value="285" aria-label="Shipping reward"></progress>
 <div id="reward" role="status"></div>
 <div class="offer"><span id="pair" class="photo right"></span><div><strong id="pick"></strong><small id="price"></small></div><button id="add">Add</button></div>
@@ -106,6 +116,6 @@
 <div class="row"><a class="mail" href="mailto:help@morepercart.com">help@morepercart.com →</a><a href="#top">Back to top ↑</a></div>
 <small>© 2026 Colton Labs LLC &nbsp; · &nbsp; Arizona, USA</small>
 </div></footer>
-<script src="lab.js?v=5"></script>
+<script src="lab.js?v=6"></script>
 <script src="collection-demo.js?v=3"></script>
 </body></html>

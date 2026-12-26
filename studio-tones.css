@@ -1,0 +1,36 @@
+/* Colton Labs editorial colors sit alongside the shared product palette. */
+:root{--cream:#faf6ef;--bronze:#87512c;--pine:#143832}
+body,.tour.lab{background:var(--cream)}
+header{background:#fffdf9e6}
+body>main{background:radial-gradient(ellipse 64% 680px at 88% 0,#bce8dbad,transparent 85%),radial-gradient(ellipse 58% 670px at 7% 300px,#ffd8ad80,transparent 89%)}
+.tour.lab main{background:none}
+.tour.lab{background:radial-gradient(ellipse 72% 720px at 100% 0,#d6f1e7,transparent),linear-gradient(#fff4e6,#faf6ef 820px)}
+.tour.lab header{background:transparent}
+.hero{background:none}
+.hero>div:first-child>.label,.hub .label,.edit>.label,.faq .label,.lab main small{color:var(--bronze)}
+.hero h1 i{color:#0066cc}
+@supports(background-clip:text){
+.hero h1 i{background:linear-gradient(110deg,#005ec4 10%,#007576 92%);background-clip:text;color:transparent}
+}
+@media(forced-colors:active){.hero h1 i{color:CanvasText}}
+.hero .btn{box-shadow:0 8px 22px -10px #0058bd99}
+#about,.tour .calc{background:var(--pine)}
+#about i,#about .label,.tour .calc small,.tour .calc output b{color:#f6d19e}
+.tour .calc input{background:#215248}
+.tour .calc .meter div{background:var(--cl-mint)}
+.routes a:nth-child(3n+1){background:#fff0dd;border-color:#efd5b4}
+.routes a:nth-child(3n+2){background:#dff3e9;border-color:#bedfcc}
+.routes a:nth-child(3n){background:#e6efff;border-color:#c8d9f6}
+.routes a:nth-child(2) svg>rect{fill:var(--pine)}
+.routes a:first-child svg>rect{fill:#612f25}
+.routes a:first-child svg g rect:last-of-type{fill:#ffbf79}
+.routes a:nth-child(2) svg g rect:nth-of-type(1){fill:#d2ab78}
+.routes a:nth-child(2) svg g rect:nth-of-type(2){fill:#ac5251}
+.routes a:nth-child(2) svg g rect:nth-of-type(3){fill:#559377}
+.routes a:nth-child(2) svg g rect:nth-of-type(4){fill:#946444}
+.routes a b{color:var(--pine)}
+.routes a em{color:#0054aa}
+#preview{background:#fffdfa;box-shadow:0 22px 60px -24px #6a442f60}
+#preview .label{color:var(--bronze)}
+#preview select{background:#eff8f3;border-color:#b3d9c6}
+footer{background:transparent}
