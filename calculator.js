@@ -5,7 +5,7 @@ const usd = new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'});
 const fmt = new Intl.NumberFormat('en-US');
 function update() {
   if (!calc.checkValidity()) {
-    result.textContent = calc.id === 'shipping' ? 'Enter a cart of at least $1, a margin from 0 to 100% and a nonnegative shipping cost.' : 'Use whole numbers from 1 to 1,000 in each field.';
+    result.textContent = calc.id === 'shipping' ? 'Enter an order of at least $1, a margin from 0 to 100% and a shipping cost of $0 or more.' : 'Use whole numbers from 1 to 1,000 in each field.';
     bar.style.width = '0%';
     return;
   }
@@ -13,9 +13,16 @@ function update() {
   let headline, detail, fraction;
   if (calc.id === 'shipping') {
     const margin = y / 100;
-    const target = margin ? Math.ceil((x + z / margin)*100 - 1e-7)/100 : null;
-    headline = target ? usd.format(target) : 'No positive margin';
-    detail = target ? usd.format(target-x)+' in extra merchandise at this margin covers '+usd.format(z)+' of new shipping cost.' : 'With zero margin, extra sales cannot fund a shipping subsidy.';
+    const target = z === 0 ? x : margin ? Math.ceil((x + z / margin)*100 - 1e-7)/100 : null;
+    headline = target ? usd.format(target) : 'No profit on extra sales';
+    if (!z) {
+      detail = 'You have no extra shipping cost to cover.';
+    } else if (!margin) {
+      detail = 'At a 0% margin, selling more won’t cover shipping.';
+    } else {
+      detail = 'On a typical ' + usd.format(x) + ' order, ' + usd.format(target - x) +
+        ' in extra sales would cover the ' + usd.format(z) + ' shipping cost.';
+    }
     fraction = target ? x/target : 0;
   } else {
     const cards = x*y;
